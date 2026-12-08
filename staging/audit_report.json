@@ -14,20 +14,14 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "87e516f5-acb9-5b04-af53-348505283e0b",
-    "details": "Produto \"PICANHA (ACIMA DE 1,6KG) ARGENTINA - LA ANONIMA\" (87e516f5-acb9-5b04-af53-348505283e0b) possui códigos [SKU:399997], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "3051f549-f3a8-5e4e-a725-3e46d41b1d69",
-    "details": "Produto \"PICANHA (1,2 A 1,59KG) ARGENTINA - LA ANONIMA\" (3051f549-f3a8-5e4e-a725-3e46d41b1d69) possui códigos [SKU:399999], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
     "item_id": "ce5497fd-41fa-5e5c-9099-fb1e54dc88a3",
     "details": "Produto \"PICANHA A ARGENTINA (ACIMA DE 1,3KG) - ARREBEEF\" (ce5497fd-41fa-5e5c-9099-fb1e54dc88a3) possui códigos [SKU:396598], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "87e516f5-acb9-5b04-af53-348505283e0b",
+    "details": "Produto \"PICANHA (ACIMA DE 1,6KG) ARGENTINA - LA ANONIMA\" (87e516f5-acb9-5b04-af53-348505283e0b) possui códigos [SKU:399997], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -44,14 +38,8 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "85449cf9-cfe2-5ab7-b070-bee66c726f07",
-    "details": "Produto \"RAQUETE URUGUAIA - VILA\" (85449cf9-cfe2-5ab7-b070-bee66c726f07) possui códigos [SKU:394728], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "ebbab0d2-328b-56ac-8bc2-b11bdf33bc30",
-    "details": "Produto \"BATATA PALITO 7MM PACOTE (2KG) - DO CHEF\" (ebbab0d2-328b-56ac-8bc2-b11bdf33bc30) possui códigos [SKU:395132], mas NENHUM EAN numérico válido!"
+    "item_id": "9e48acd9-9ab7-5f4d-95b8-8e71bce7e2e8",
+    "details": "Produto \"PICANHA A SEM PELE MATURADA (ABAIXO DE 1,3KG) URUGUAIA - FRIGOYI\" (9e48acd9-9ab7-5f4d-95b8-8e71bce7e2e8) possui códigos [SKU:364321], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -62,8 +50,20 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "60df68c3-ef28-5b0a-bf4d-d144e840756a",
-    "details": "Produto \"BARRIGA SUÍNA COM PELE - FRIELLA\" (60df68c3-ef28-5b0a-bf4d-d144e840756a) possui códigos [SKU:363569], mas NENHUM EAN numérico válido!"
+    "item_id": "d4a6e6c2-9c15-5a78-a361-11a6be285688",
+    "details": "Produto \"CHARQUE DIANTEIRO (5KG) - BERTIN\" (d4a6e6c2-9c15-5a78-a361-11a6be285688) possui códigos [SKU:370110], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "ebbab0d2-328b-56ac-8bc2-b11bdf33bc30",
+    "details": "Produto \"BATATA PALITO 7MM PACOTE (2KG) - DO CHEF\" (ebbab0d2-328b-56ac-8bc2-b11bdf33bc30) possui códigos [SKU:395132], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "3051f549-f3a8-5e4e-a725-3e46d41b1d69",
+    "details": "Produto \"PICANHA (1,2 A 1,59KG) ARGENTINA - LA ANONIMA\" (3051f549-f3a8-5e4e-a725-3e46d41b1d69) possui códigos [SKU:399999], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -74,20 +74,14 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "66d77b1f-1046-59c3-a034-9dcc27caf5c4",
-    "details": "Produto \"MEIO DA ASA IQF PACOTE - SEARA\" (66d77b1f-1046-59c3-a034-9dcc27caf5c4) possui códigos [SKU:374431, DUN:17894904958617], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "9e48acd9-9ab7-5f4d-95b8-8e71bce7e2e8",
-    "details": "Produto \"PICANHA A SEM PELE MATURADA (ABAIXO DE 1,3KG) URUGUAIA - FRIGOYI\" (9e48acd9-9ab7-5f4d-95b8-8e71bce7e2e8) possui códigos [SKU:364321], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
     "item_id": "9d6ad4e9-f372-5830-9990-02bf78f2c4cf",
     "details": "Produto \"CARRÉ T-BONE OVINO - DO CHEF\" (9d6ad4e9-f372-5830-9990-02bf78f2c4cf) possui códigos [SKU:399041], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "6b74a17b-d412-538a-b2e3-8c75e6466726",
+    "details": "Produto \"LOMBO SUÍNO - LAR\" (6b74a17b-d412-538a-b2e3-8c75e6466726) possui códigos [SKU:217251, DUN:17896419733420], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -98,14 +92,8 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "982481a7-af79-5d66-bacb-6063cd085e41",
-    "details": "Produto \"LINGUIÇA ESPECIAL DE PERNIL PACOTE (5KG) - SEARA\" (982481a7-af79-5d66-bacb-6063cd085e41) possui códigos [SKU:350433, DUN:17894904005069], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "5c0b6c7b-d1d8-504d-84f6-c78d501c0bea",
-    "details": "Produto \"SOBREPALETA SUÍNA SEM OSSO - FRIELLA\" (5c0b6c7b-d1d8-504d-84f6-c78d501c0bea) possui códigos [SKU:364382], mas NENHUM EAN numérico válido!"
+    "item_id": "c1ff6eb8-0fde-5aa1-bf21-d3a03e9279b5",
+    "details": "Produto \"FILÉ DE TILÁPIA (ACIMA DE 140G) SEM PELE (10KG) GRANEL - PLANALTO\" (c1ff6eb8-0fde-5aa1-bf21-d3a03e9279b5) possui códigos [SKU:398099], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -116,8 +104,32 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "13f8e994-94ad-54ea-9546-c5fdd45adb91",
-    "details": "Produto \"FILÉ DE PEITO SEM SASSAMI PACOTE - CANÇÃO\" (13f8e994-94ad-54ea-9546-c5fdd45adb91) possui códigos [SKU:364479], mas NENHUM EAN numérico válido!"
+    "item_id": "5c0b6c7b-d1d8-504d-84f6-c78d501c0bea",
+    "details": "Produto \"SOBREPALETA SUÍNA SEM OSSO - FRIELLA\" (5c0b6c7b-d1d8-504d-84f6-c78d501c0bea) possui códigos [SKU:364382], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "f16e4b36-796a-5516-99f5-32ed5f9b3d81",
+    "details": "Produto \"COXA E SOBRECOXA (20KG) PACOTE - JAGUÁ\" (f16e4b36-796a-5516-99f5-32ed5f9b3d81) possui códigos [SKU:217050], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "76e85011-4105-531a-95f2-f37272d7456b",
+    "details": "Produto \"FILÉ MIGNON SUÍNO SEM OSSO - LAR\" (76e85011-4105-531a-95f2-f37272d7456b) possui códigos [DUN:17896419733475, SKU:217071], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "e5125996-3015-5401-ab34-c8de944fc43a",
+    "details": "Produto \"FILÉ DE COXA E SOBRECOXA BANDEJA (1KG) - SEARA (385279)\" (e5125996-3015-5401-ab34-c8de944fc43a) possui códigos [SKU:385279, DUN:17894904255433], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "3ffeef1f-5be3-5484-8d2f-d077599a6a54",
+    "details": "Produto \"COXA E SOBRECOXA (20KG) PACOTE - JAGUÁ\" (3ffeef1f-5be3-5484-8d2f-d077599a6a54) possui códigos [SKU:217051], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -128,26 +140,56 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "54c63ad4-d8fa-5569-8a61-78c21a00fa0e",
-    "details": "Produto \"FILÉ DE TILÁPIA GRANEL (15KG) - PLANALTO\" (54c63ad4-d8fa-5569-8a61-78c21a00fa0e) possui códigos [SKU:363595], mas NENHUM EAN numérico válido!"
+    "item_id": "60ed9bc8-6c4f-5cbd-8ef3-56208bdeabb8",
+    "details": "Produto \"BARRIGA SUÍNA SEM OSSO E SEM PELE - LAR\" (60ed9bc8-6c4f-5cbd-8ef3-56208bdeabb8) possui códigos [SKU:217250], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "46ebfff6-c709-5266-a945-0f992de3488e",
-    "details": "Produto \"FILÉ DE MEIO PEITO SEM PELE  PACOTE (7,5KG) - SEARA\" (46ebfff6-c709-5266-a945-0f992de3488e) possui códigos [SKU:399952, DUN:17894904545220], mas NENHUM EAN numérico válido!"
+    "item_id": "0acd5403-6571-5368-87c3-0e287b308b35",
+    "details": "Produto \"FILÉ DE MERLUZA SEM PELE (60 A 200G) INTERFOLHADO (21KG) - BANFITA\" (0acd5403-6571-5368-87c3-0e287b308b35) possui códigos [SKU:399781], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "f91b0985-65e4-5b0c-8ea8-fa7feab4ddba",
-    "details": "Produto \"CARRÉ OVINO FRANCÊS (12 A 14) 340 A 397G - SWIFT\" (f91b0985-65e4-5b0c-8ea8-fa7feab4ddba) possui códigos [SKU:399877], mas NENHUM EAN numérico válido!"
+    "item_id": "ed81fab1-9f75-5f7c-809c-dfa297efe326",
+    "details": "Produto \"BARRIGA COM PELE - LAR\" (ed81fab1-9f75-5f7c-809c-dfa297efe326) possui códigos [SKU:217072], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "1ad874a8-2ba2-563f-9a65-cafa6299a6ba",
-    "details": "Produto \"CARRÉ FRANCÊS (14 A 16) 397 A 454G - SWIFT\" (1ad874a8-2ba2-563f-9a65-cafa6299a6ba) possui códigos [SKU:399878], mas NENHUM EAN numérico válido!"
+    "item_id": "f0d541e6-0057-5e21-9ea7-39da3344b6e8",
+    "details": "Produto \"PICANHA SEM PELE (1,2 A 1,6KG) 30KG ARGENTINA - GORINA\" (f0d541e6-0057-5e21-9ea7-39da3344b6e8) possui códigos [SKU:366548], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "c6a92e81-0173-56c4-b81f-00585f4ea0ef",
+    "details": "Produto \"BATATA PALITO 9MM PACOTE (2KG) - DO CHEF\" (c6a92e81-0173-56c4-b81f-00585f4ea0ef) possui códigos [SKU:378942], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "c5042581-67d7-5c90-8878-847b6e2e8dc7",
+    "details": "Produto \"BACON EM PEDAÇOS - SEARA\" (c5042581-67d7-5c90-8878-847b6e2e8dc7) possui códigos [SKU:387723, DUN:17894904238962], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "1f0781a4-59ed-5e8c-95b1-d1feebf0f633",
+    "details": "Produto \"ATUM EM POSTA (5KG) - GONDOMAR\" (1f0781a4-59ed-5e8c-95b1-d1feebf0f633) possui códigos [SKU:217080], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "60df68c3-ef28-5b0a-bf4d-d144e840756a",
+    "details": "Produto \"BARRIGA SUÍNA COM PELE - FRIELLA\" (60df68c3-ef28-5b0a-bf4d-d144e840756a) possui códigos [SKU:363569], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "13f8e994-94ad-54ea-9546-c5fdd45adb91",
+    "details": "Produto \"FILÉ DE PEITO SEM SASSAMI PACOTE - CANÇÃO\" (13f8e994-94ad-54ea-9546-c5fdd45adb91) possui códigos [SKU:364479], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -158,20 +200,38 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "d4a6e6c2-9c15-5a78-a361-11a6be285688",
-    "details": "Produto \"CHARQUE DIANTEIRO (5KG) - BERTIN\" (d4a6e6c2-9c15-5a78-a361-11a6be285688) possui códigos [SKU:370110], mas NENHUM EAN numérico válido!"
+    "item_id": "66d77b1f-1046-59c3-a034-9dcc27caf5c4",
+    "details": "Produto \"MEIO DA ASA IQF PACOTE - SEARA\" (66d77b1f-1046-59c3-a034-9dcc27caf5c4) possui códigos [SKU:374431, DUN:17894904958617], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "b16459f3-2461-5716-affe-4eed110033ed",
-    "details": "Produto \"CORAÇÃO DE FRANGO PACOTE - CANÇÃO\" (b16459f3-2461-5716-affe-4eed110033ed) possui códigos [SKU:363890], mas NENHUM EAN numérico válido!"
+    "item_id": "1ad874a8-2ba2-563f-9a65-cafa6299a6ba",
+    "details": "Produto \"CARRÉ FRANCÊS (14 A 16) 397 A 454G - SWIFT\" (1ad874a8-2ba2-563f-9a65-cafa6299a6ba) possui códigos [SKU:399878], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "d956f8f3-ca1b-56f3-8cc2-790d8e0bd814",
-    "details": "Produto \"BISTECA SUÍNA (5KG) - FRIELLA\" (d956f8f3-ca1b-56f3-8cc2-790d8e0bd814) possui códigos [SKU:368569], mas NENHUM EAN numérico válido!"
+    "item_id": "41bf0c1b-37d3-5968-985e-911a88144cad",
+    "details": "Produto \"SARDINHA LAJE ESPALMADA PACOTE (1KG) - BALPESCA\" (41bf0c1b-37d3-5968-985e-911a88144cad) possui códigos [SKU:217099], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "f7dd28e3-a3a6-5fa5-9bfc-c3bfe598a295",
+    "details": "Produto \"SOBRECOXA DE FRANGO IQF - LAR\" (f7dd28e3-a3a6-5fa5-9bfc-c3bfe598a295) possui códigos [SKU:364539], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "46ebfff6-c709-5266-a945-0f992de3488e",
+    "details": "Produto \"FILÉ DE MEIO PEITO SEM PELE  PACOTE (7,5KG) - SEARA\" (46ebfff6-c709-5266-a945-0f992de3488e) possui códigos [DUN:17894904545220, SKU:399952], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "16de8641-cf4c-5c8d-a8a6-410e25150392",
+    "details": "Produto \"MAMINHA ARGENTINA - GORINA\" (16de8641-cf4c-5c8d-a8a6-410e25150392) possui códigos [SKU:217124], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -182,14 +242,74 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "776db632-a10b-59ae-af11-c29fe6aea06d",
-    "details": "Produto \"CHARQUE PONTA DE AGULHA (5KG) - BERTIN\" (776db632-a10b-59ae-af11-c29fe6aea06d) possui códigos [SKU:370109], mas NENHUM EAN numérico válido!"
+    "item_id": "b16459f3-2461-5716-affe-4eed110033ed",
+    "details": "Produto \"CORAÇÃO DE FRANGO PACOTE - CANÇÃO\" (b16459f3-2461-5716-affe-4eed110033ed) possui códigos [SKU:363890], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "ce8dfb40-98a9-50e8-abfa-32fe22ea2cde",
-    "details": "Produto \"CAÇÃO EM POSTA PACOTE (800G) - PLANALTO\" (ce8dfb40-98a9-50e8-abfa-32fe22ea2cde) possui códigos [SKU:380067], mas NENHUM EAN numérico válido!"
+    "item_id": "d0eff7f7-e162-5048-8956-f90645bf0a74",
+    "details": "Produto \"CORVINA INTEIRA (1 A 2KG) GRANEL 15KG - LUZITANIA\" (d0eff7f7-e162-5048-8956-f90645bf0a74) possui códigos [SKU:217119], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "f640296c-a995-5792-a0db-719ba3789891",
+    "details": "Produto \"MEIO PEITO SEM OSSO, SEM PELE E SEM FILÉZINHO INTERFOLHADO - CANÇÃO\" (f640296c-a995-5792-a0db-719ba3789891) possui códigos [SKU:217128], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "3974490c-dd14-5fdd-983a-86bc241a32dd",
+    "details": "Produto \"FRALDA MATURADA - PANDO\" (3974490c-dd14-5fdd-983a-86bc241a32dd) possui códigos [SKU:366856], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "83f7fb63-3900-5da7-8b70-086d9a5cee9a",
+    "details": "Produto \"FILÉ DE COXA E SOBRECOXA IQF - LAR\" (83f7fb63-3900-5da7-8b70-086d9a5cee9a) possui códigos [SKU:364544], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "369fd19f-a47c-514f-b170-f130137dabb1",
+    "details": "Produto \"COSTELA DO TRASEIRO (JANELA) - 1953\" (369fd19f-a47c-514f-b170-f130137dabb1) possui códigos [SKU:399268], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "f91b0985-65e4-5b0c-8ea8-fa7feab4ddba",
+    "details": "Produto \"CARRÉ OVINO FRANCÊS (12 A 14) 340 A 397G - SWIFT\" (f91b0985-65e4-5b0c-8ea8-fa7feab4ddba) possui códigos [SKU:399877], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "213e0f1c-b9c4-58c9-9043-f1ceab85672c",
+    "details": "Produto \"PICANHA (1,3 A 1,6KG) ARGENTINA - GORINA\" (213e0f1c-b9c4-58c9-9043-f1ceab85672c) possui códigos [SKU:217151], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "b85c51ce-290f-5092-b16c-6e42e0cb4e1c",
+    "details": "Produto \"COXA DE FRANGO IQF - LAR\" (b85c51ce-290f-5092-b16c-6e42e0cb4e1c) possui códigos [SKU:364660], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "c5ff615a-a1b7-58a2-bcdf-2fb41e4f34c3",
+    "details": "Produto \"LINGUICA CALABRESA (400G) - SEARA\" (c5ff615a-a1b7-58a2-bcdf-2fb41e4f34c3) possui códigos [SKU:370696, DUN:17894904009869], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "15caa846-8c98-5dcc-961d-63a54faa2318",
+    "details": "Produto \"PICANHA (ACIMA DE 1,6KG) ARGENTINA - GORINA\" (15caa846-8c98-5dcc-961d-63a54faa2318) possui códigos [SKU:217158], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "b64c6e32-f418-57f7-8288-15ab6ac4a0c7",
+    "details": "Produto \"CARRÉ T-BONE OVINO - SIMUNOVIC\" (b64c6e32-f418-57f7-8288-15ab6ac4a0c7) possui códigos [SKU:368996], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -206,6 +326,60 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
+    "item_id": "776db632-a10b-59ae-af11-c29fe6aea06d",
+    "details": "Produto \"CHARQUE PONTA DE AGULHA (5KG) - BERTIN\" (776db632-a10b-59ae-af11-c29fe6aea06d) possui códigos [SKU:370109], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "54c63ad4-d8fa-5569-8a61-78c21a00fa0e",
+    "details": "Produto \"FILÉ DE TILÁPIA GRANEL (15KG) - PLANALTO\" (54c63ad4-d8fa-5569-8a61-78c21a00fa0e) possui códigos [SKU:363595], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "c4db511a-3ac2-5cd9-ac93-cd5f0ae0781d",
+    "details": "Produto \"SASSAMI DE FRANGO PACOTE - LAR\" (c4db511a-3ac2-5cd9-ac93-cd5f0ae0781d) possui códigos [SKU:366047], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "7388a8eb-a3c1-5259-8803-1be659d2ffc2",
+    "details": "Produto \"PIRAMUTABA COM PELE EM POSTAS - NORTEBRAS\" (7388a8eb-a3c1-5259-8803-1be659d2ffc2) possui códigos [SKU:385270], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "982481a7-af79-5d66-bacb-6063cd085e41",
+    "details": "Produto \"LINGUIÇA ESPECIAL DE PERNIL PACOTE (5KG) - SEARA\" (982481a7-af79-5d66-bacb-6063cd085e41) possui códigos [SKU:350433, DUN:17894904005069], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "3524fb0c-9913-57bd-889d-b58b920209dd",
+    "details": "Produto \"CORAÇÃO DE FRANGO PACOTE (1KG) - SEARA\" (3524fb0c-9913-57bd-889d-b58b920209dd) possui códigos [SKU:350502, DUN:17894904018168], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "9d5cb115-a1ab-544c-a870-55c3628086ca",
+    "details": "Produto \"SOBREPALETA SUÍNA COM OSSO - FRIELLA\" (9d5cb115-a1ab-544c-a870-55c3628086ca) possui códigos [SKU:363574], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "ef39f182-ac8e-594d-9765-87a382fe11be",
+    "details": "Produto \"PICANHA SEM PELE (ACIMA DE 1,6KG) ARGENTINA - GORINA\" (ef39f182-ac8e-594d-9765-87a382fe11be) possui códigos [SKU:6876], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "72b924a3-8cd4-5cb1-a329-700968e983eb",
+    "details": "Produto \"PICANHA SEM PELE (ABAIXO DE 1,2KG) 30KG - GORINA\" (72b924a3-8cd4-5cb1-a329-700968e983eb) possui códigos [SKU:6935], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
     "item_id": "60581e84-4326-5b1f-8086-69b8d42832c0",
     "details": "Produto \"FRANGO À PASSARINHO PACOTE IQF - LAR\" (60581e84-4326-5b1f-8086-69b8d42832c0) possui códigos [SKU:364537], mas NENHUM EAN numérico válido!"
   },
@@ -214,6 +388,30 @@
     "severity": "CRITICAL",
     "item_id": "c84184c6-19cc-5a34-a5d3-46dd4280ab02",
     "details": "Produto \"Jerked Beef Ponta De Agulha Perdigão Montana - 400g\" (c84184c6-19cc-5a34-a5d3-46dd4280ab02) possui códigos [SKU:800506], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "85449cf9-cfe2-5ab7-b070-bee66c726f07",
+    "details": "Produto \"RAQUETE URUGUAIA - VILA\" (85449cf9-cfe2-5ab7-b070-bee66c726f07) possui códigos [SKU:394728], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "46120bcf-c732-5fe6-aad5-f80213f22818",
+    "details": "Produto \"CARRÉ OVINO FRANCÊS (ACIMA DE 550G) - DO CHEF\" (46120bcf-c732-5fe6-aad5-f80213f22818) possui códigos [SKU:398589], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "d956f8f3-ca1b-56f3-8cc2-790d8e0bd814",
+    "details": "Produto \"BISTECA SUÍNA (5KG) - FRIELLA\" (d956f8f3-ca1b-56f3-8cc2-790d8e0bd814) possui códigos [SKU:368569], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "0e630b73-2027-52c0-90e3-042513d59b01",
+    "details": "Produto \"COXA E SOBRECOXA PACOTE - CANÇÃO\" (0e630b73-2027-52c0-90e3-042513d59b01) possui códigos [SKU:7966], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -230,6 +428,12 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
+    "item_id": "f148d172-14f9-5bb1-b8fe-2580bb900a5a",
+    "details": "Produto \"CONTRA FILÉ (SEM PONTA) - FRIBOI\" (f148d172-14f9-5bb1-b8fe-2580bb900a5a) possui códigos [SKU:8518], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
     "item_id": "d4e25332-f216-50b9-984c-a9f78cc4cede",
     "details": "Produto \"FILÉ DE MERLUZA INTERFOLHADO (60 A 240G) 21KG - POLO SUR\" (d4e25332-f216-50b9-984c-a9f78cc4cede) possui códigos [SKU:396535], mas NENHUM EAN numérico válido!"
   },
@@ -237,7 +441,7 @@
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
     "item_id": "289615fb-990c-568b-9352-ce38c54e2bc1",
-    "details": "Produto \"FILÉ DE MERLUZA SEM PELE INTERFOLHADO - LACAR FISH\" (289615fb-990c-568b-9352-ce38c54e2bc1) possui códigos [SKU:365092], mas NENHUM EAN numérico válido!"
+    "details": "Produto \"FILÉ DE MERLUZA SEM PELE INTERFOLHADO (7KG) - LACAR FISH\" (289615fb-990c-568b-9352-ce38c54e2bc1) possui códigos [SKU:365092], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -248,14 +452,14 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "849a65d1-1717-5982-a59d-d7b043c1757d",
-    "details": "Produto \"FILÉ DE MERLUZÃO SEM PELE (10KG) INTERFOLHADO - GOOD FISH\" (849a65d1-1717-5982-a59d-d7b043c1757d) possui códigos [SKU:398978], mas NENHUM EAN numérico válido!"
+    "item_id": "921eb582-5f0a-5d40-994b-2736f8e4310e",
+    "details": "Produto \"Picanha Maturada Argentina Perdigão na Brasa - 900g\" (921eb582-5f0a-5d40-994b-2736f8e4310e) possui códigos [SKU:165783], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "921eb582-5f0a-5d40-994b-2736f8e4310e",
-    "details": "Produto \"Picanha Maturada Argentina Perdigão na Brasa - 900g\" (921eb582-5f0a-5d40-994b-2736f8e4310e) possui códigos [SKU:165783], mas NENHUM EAN numérico válido!"
+    "item_id": "849a65d1-1717-5982-a59d-d7b043c1757d",
+    "details": "Produto \"FILÉ DE MERLUZÃO SEM PELE (10KG) INTERFOLHADO - GOOD FISH\" (849a65d1-1717-5982-a59d-d7b043c1757d) possui códigos [SKU:398978], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -272,6 +476,18 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
+    "item_id": "37341666-491d-5b73-b426-0267b6b85914",
+    "details": "Produto \"Chester Tradicional 3,9 kg a 4,2 kg\" (37341666-491d-5b73-b426-0267b6b85914) possui códigos [SKU:153583], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "22a100e2-5da4-5549-89b4-ad225dbd830c",
+    "details": "Produto \"Maminha Da Alcatra Sadia Bassi Stars\" (22a100e2-5da4-5549-89b4-ad225dbd830c) possui códigos [SKU:5801044], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
     "item_id": "f7d02545-c866-5b5a-8bbe-9d4692dccf66",
     "details": "Produto \"FILÉ DE COXA E SOBRECOXA COM PELE INTERFOLHADO - PIONEIRO\" (f7d02545-c866-5b5a-8bbe-9d4692dccf66) possui códigos [SKU:364546], mas NENHUM EAN numérico válido!"
   },
@@ -284,14 +500,8 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "37341666-491d-5b73-b426-0267b6b85914",
-    "details": "Produto \"Chester Tradicional 3,9 kg a 4,2 kg\" (37341666-491d-5b73-b426-0267b6b85914) possui códigos [SKU:153583], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "22a100e2-5da4-5549-89b4-ad225dbd830c",
-    "details": "Produto \"Maminha Da Alcatra Sadia Bassi Stars\" (22a100e2-5da4-5549-89b4-ad225dbd830c) possui códigos [SKU:5801044], mas NENHUM EAN numérico válido!"
+    "item_id": "6c01e6e6-d5a1-5823-811b-97a9cadc4ccb",
+    "details": "Produto \"Acém Short Rib Sadia Bassi Stars - 4 a 6,5kg\" (6c01e6e6-d5a1-5823-811b-97a9cadc4ccb) possui códigos [SKU:5801033], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -308,8 +518,8 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "6c01e6e6-d5a1-5823-811b-97a9cadc4ccb",
-    "details": "Produto \"Acém Short Rib Sadia Bassi Stars - 4 a 6,5kg\" (6c01e6e6-d5a1-5823-811b-97a9cadc4ccb) possui códigos [SKU:5801033], mas NENHUM EAN numérico válido!"
+    "item_id": "db936672-24b3-5b72-9ddb-085336563bb8",
+    "details": "Produto \"BATATA CRINKLE PROFESSIONAL PACOTE (2KG) - EASYCHEF\" (db936672-24b3-5b72-9ddb-085336563bb8) possui códigos [SKU:394858], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -320,8 +530,8 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "db936672-24b3-5b72-9ddb-085336563bb8",
-    "details": "Produto \"BATATA CRINKLE PROFESSIONAL PACOTE (2KG) - EASYCHEF\" (db936672-24b3-5b72-9ddb-085336563bb8) possui códigos [SKU:394858], mas NENHUM EAN numérico válido!"
+    "item_id": "0363b8a7-cbdd-59d2-a595-a0e8c6cdc474",
+    "details": "Produto \"Chester Azeite e Ervas 3,9 kg a 4,2 kg\" (0363b8a7-cbdd-59d2-a595-a0e8c6cdc474) possui códigos [SKU:161929], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -344,18 +554,6 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "0363b8a7-cbdd-59d2-a595-a0e8c6cdc474",
-    "details": "Produto \"Chester Azeite e Ervas 3,9 kg a 4,2 kg\" (0363b8a7-cbdd-59d2-a595-a0e8c6cdc474) possui códigos [SKU:161929], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "66e74f84-44f0-56d4-8e5a-7c5f15f64256",
-    "details": "Produto \"Picanha Uruguaia L Sadia Bassi - 0,7 a 1,4kg\" (66e74f84-44f0-56d4-8e5a-7c5f15f64256) possui códigos [SKU:800060], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
     "item_id": "fece2c89-702e-5778-ba65-7c90a72026b1",
     "details": "Produto \"LINGUIÇA TIPO CALABRESA RETA (2,5KG) - FRIELLA\" (fece2c89-702e-5778-ba65-7c90a72026b1) possui códigos [SKU:374349], mas NENHUM EAN numérico válido!"
   },
@@ -374,26 +572,26 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "335da2e2-00c5-5e73-b119-ccce47e9aa1e",
-    "details": "Produto \"PICANHA URUGUAI - NIREA\" (335da2e2-00c5-5e73-b119-ccce47e9aa1e) possui códigos [SKU:392543], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
     "item_id": "2265fdb3-939b-50ad-b238-83a90b4dbc3e",
     "details": "Produto \"Posta De Bacalhau Dessalgado Soguima\" (2265fdb3-939b-50ad-b238-83a90b4dbc3e) possui códigos [SKU:800119], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "028836ad-6d99-51e4-9075-d3fdca3bcafd",
-    "details": "Produto \"COSTELA DO TRASEIRO COM OSSO (8 RIPAS) URUGUAIA - LAS PIEDRA\" (028836ad-6d99-51e4-9075-d3fdca3bcafd) possui códigos [SKU:395313], mas NENHUM EAN numérico válido!"
+    "item_id": "335da2e2-00c5-5e73-b119-ccce47e9aa1e",
+    "details": "Produto \"PICANHA URUGUAI - NIREA\" (335da2e2-00c5-5e73-b119-ccce47e9aa1e) possui códigos [SKU:392543], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
     "item_id": "2c9518c6-09e9-5040-8239-a8dfa6f03c33",
     "details": "Produto \"Jerked Beef Ponta De Agulha Perdigão Montana - 30kg\" (2c9518c6-09e9-5040-8239-a8dfa6f03c33) possui códigos [SKU:800416], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "028836ad-6d99-51e4-9075-d3fdca3bcafd",
+    "details": "Produto \"COSTELA DO TRASEIRO COM OSSO (8 RIPAS) URUGUAIA - LAS PIEDRA\" (028836ad-6d99-51e4-9075-d3fdca3bcafd) possui códigos [SKU:395313], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -418,12 +616,6 @@
     "severity": "CRITICAL",
     "item_id": "801d8d62-5d75-5619-b701-bf9f78fac08b",
     "details": "Produto \"COXINHA DE ASA DE FRANGO (20KG) PACOTE - LAR\" (801d8d62-5d75-5619-b701-bf9f78fac08b) possui códigos [SKU:376785], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "974e442d-2bf4-52c5-9976-2b17f9ee9f75",
-    "details": "Produto \"Picanha Pesada Sadia Bassi Stars - 1,4kg\" (974e442d-2bf4-52c5-9976-2b17f9ee9f75) possui códigos [SKU:800056], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -476,12 +668,6 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "0efb348a-ea3f-51ce-9056-9473eb3476b0",
-    "details": "Produto \"Picanha Uruguaia L Sadia Bassi Stars\" (0efb348a-ea3f-51ce-9056-9473eb3476b0) possui códigos [SKU:163822], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
     "item_id": "b838a28c-14d5-520b-b21d-426db60d82d0",
     "details": "Produto \"PICANHA A ANGUS (0,9 A 1,3KG) MATURADA URUGUAIA - LAS MORAS\" (b838a28c-14d5-520b-b21d-426db60d82d0) possui códigos [SKU:385587], mas NENHUM EAN numérico válido!"
   },
@@ -518,18 +704,6 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "82ec23c9-3c2b-5532-8cd1-b835443c1c1e",
-    "details": "Produto \"QUEIJO PRATO (3KG) - NATVILLE\" (82ec23c9-3c2b-5532-8cd1-b835443c1c1e) possui códigos [SKU:365599], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "463eea06-6d90-54b9-9339-fde40156ff3b",
-    "details": "Produto \"FILÉ DE SALMÃO EM PEDAÇOS COM PELE - PLANALTO\" (463eea06-6d90-54b9-9339-fde40156ff3b) possui códigos [SKU:384753], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
     "item_id": "41c75fde-4215-5c47-a1ff-f32485716741",
     "details": "Produto \"Peito Jerked Beef Dianteiro Perdigão Montana\" (41c75fde-4215-5c47-a1ff-f32485716741) possui códigos [SKU:800409], mas NENHUM EAN numérico válido!"
   },
@@ -538,6 +712,18 @@
     "severity": "CRITICAL",
     "item_id": "99c4bbbd-c0ac-50d2-9674-cc353aa0327c",
     "details": "Produto \"COSTELA SUI CONG NABRASA PD PVAR\" (99c4bbbd-c0ac-50d2-9674-cc353aa0327c) possui códigos [SKU:174814], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "82ec23c9-3c2b-5532-8cd1-b835443c1c1e",
+    "details": "Produto \"QUEIJO PRATO (3KG) - NATVILLE\" (82ec23c9-3c2b-5532-8cd1-b835443c1c1e) possui códigos [SKU:365599], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "463eea06-6d90-54b9-9339-fde40156ff3b",
+    "details": "Produto \"FILÉ DE SALMÃO EM PEDAÇOS COM PELE - PLANALTO\" (463eea06-6d90-54b9-9339-fde40156ff3b) possui códigos [SKU:384753], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -560,6 +746,12 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
+    "item_id": "97ced4c4-a0d3-5c2c-99a9-a3ffe3ca2150",
+    "details": "Produto \"Picanha Importado Leve San Jacinto - 1,2 a 1,8kg\" (97ced4c4-a0d3-5c2c-99a9-a3ffe3ca2150) possui códigos [SKU:771513], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
     "item_id": "e2e3ddcf-c0bb-5d47-8dd0-1e160d9fe9e6",
     "details": "Produto \"BATATA EXTRA CROCANTE DELIVERY 9MM PACOTE - DO CHEF\" (e2e3ddcf-c0bb-5d47-8dd0-1e160d9fe9e6) possui códigos [SKU:385218], mas NENHUM EAN numérico válido!"
   },
@@ -572,20 +764,8 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "97ced4c4-a0d3-5c2c-99a9-a3ffe3ca2150",
-    "details": "Produto \"Picanha Importado Leve San Jacinto - 1,2 a 1,8kg\" (97ced4c4-a0d3-5c2c-99a9-a3ffe3ca2150) possui códigos [SKU:771513], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
     "item_id": "3f33d58a-3588-554b-887b-19a8178ded74",
     "details": "Produto \"PRESUNTO COZIDO MAGRO OVAL - SEARA\" (3f33d58a-3588-554b-887b-19a8178ded74) possui códigos [DUN:17894904006301, SKU:368813], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "4550101e-2d19-57ff-b66d-8476eea5fbc2",
-    "details": "Produto \"BATATA XADREZ-CRISCUTS TEMPERADA PACOTE (2KG) - LAMB WESTON\" (4550101e-2d19-57ff-b66d-8476eea5fbc2) possui códigos [SKU:396311], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -598,6 +778,12 @@
     "severity": "CRITICAL",
     "item_id": "9775ef67-7df8-589d-ac18-dd10db7a0f39",
     "details": "Produto \"MÚSCULO DO DIANTEIRO (CUBOS 25MM) IQF - FRIBOI\" (9775ef67-7df8-589d-ac18-dd10db7a0f39) possui códigos [SKU:387627], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "4550101e-2d19-57ff-b66d-8476eea5fbc2",
+    "details": "Produto \"BATATA XADREZ-CRISCUTS TEMPERADA PACOTE (2KG) - LAMB WESTON\" (4550101e-2d19-57ff-b66d-8476eea5fbc2) possui códigos [SKU:396311], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -638,14 +824,14 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "f614ee53-f43f-5936-8509-3928d606e548",
-    "details": "Produto \"CORAÇÃO FRANGO BANDEJA- SEARA\" (f614ee53-f43f-5936-8509-3928d606e548) possui códigos [SKU:371276, DUN:17894904015426], mas NENHUM EAN numérico válido!"
+    "item_id": "aab6977f-4602-589a-ba0a-2b0e83ca7ba6",
+    "details": "Produto \"GALETO COM OSSO (500G A 800G) PACOTE - SEARA\" (aab6977f-4602-589a-ba0a-2b0e83ca7ba6) possui códigos [SKU:388489], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "aab6977f-4602-589a-ba0a-2b0e83ca7ba6",
-    "details": "Produto \"GALETO COM OSSO (500G A 800G) PACOTE - SEARA\" (aab6977f-4602-589a-ba0a-2b0e83ca7ba6) possui códigos [SKU:388489], mas NENHUM EAN numérico válido!"
+    "item_id": "f614ee53-f43f-5936-8509-3928d606e548",
+    "details": "Produto \"CORAÇÃO FRANGO BANDEJA- SEARA\" (f614ee53-f43f-5936-8509-3928d606e548) possui códigos [SKU:371276, DUN:17894904015426], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -740,6 +926,12 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
+    "item_id": "f61986d1-059e-5cc8-8322-db9d471ddd07",
+    "details": "Produto \"COSTELA DO TRASEIRO (PIRULITO) URUGUAIA - NIREA\" (f61986d1-059e-5cc8-8322-db9d471ddd07) possui códigos [SKU:399007], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
     "item_id": "8ad1c7b7-a425-54d2-ac87-231304e23ff5",
     "details": "Produto \"Picanha Fatiada Quickfood\" (8ad1c7b7-a425-54d2-ac87-231304e23ff5) possui códigos [SKU:157512], mas NENHUM EAN numérico válido!"
   },
@@ -748,12 +940,6 @@
     "severity": "CRITICAL",
     "item_id": "86b5b67f-1e46-5da0-82c4-fc88a5e51f97",
     "details": "Produto \"FILÉ DE PEITO BANDEJA - SEARA\" (86b5b67f-1e46-5da0-82c4-fc88a5e51f97) possui códigos [SKU:370655, DUN:17894904015105], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "f61986d1-059e-5cc8-8322-db9d471ddd07",
-    "details": "Produto \"COSTELA DO TRASEIRO (PIRULITO) URUGUAIA - NIREA\" (f61986d1-059e-5cc8-8322-db9d471ddd07) possui códigos [SKU:399007], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -788,14 +974,14 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "9c2110e7-bea1-583c-91eb-a9af35058e4a",
-    "details": "Produto \"FILÉ DE PANGA PREMIUM INTERFOLHADO (5KG) - FATIFISH\" (9c2110e7-bea1-583c-91eb-a9af35058e4a) possui códigos [SKU:369674], mas NENHUM EAN numérico válido!"
+    "item_id": "80bc15dd-d691-5593-b910-cdf70a04c2ee",
+    "details": "Produto \"Picanha Uruguaia P Sadia Bassi Stars\" (80bc15dd-d691-5593-b910-cdf70a04c2ee) possui códigos [SKU:163821], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "80bc15dd-d691-5593-b910-cdf70a04c2ee",
-    "details": "Produto \"Picanha Uruguaia P Sadia Bassi Stars\" (80bc15dd-d691-5593-b910-cdf70a04c2ee) possui códigos [SKU:163821], mas NENHUM EAN numérico válido!"
+    "item_id": "9c2110e7-bea1-583c-91eb-a9af35058e4a",
+    "details": "Produto \"FILÉ DE PANGA PREMIUM INTERFOLHADO (5KG) - FATIFISH\" (9c2110e7-bea1-583c-91eb-a9af35058e4a) possui códigos [SKU:369674], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -830,26 +1016,26 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "f962e0f0-047e-5d02-929d-b84e6e2614bb",
-    "details": "Produto \"FILÉ DE PANGA SEM GORDURA GRANEL - JEAN VELEIRO\" (f962e0f0-047e-5d02-929d-b84e6e2614bb) possui códigos [SKU:398627], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "f39b1a58-1979-5429-9749-e4dbf82fe11e",
-    "details": "Produto \"MAMINHA URUGUAIA (15KG) - TACUAREMBO\" (f39b1a58-1979-5429-9749-e4dbf82fe11e) possui códigos [SKU:385695], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
     "item_id": "eac1afd3-86cf-5326-bc9a-da515b7f8854",
     "details": "Produto \"Filé de Salmão Coho Premium Pacote Aysencoho - 700g a 1,8kg\" (eac1afd3-86cf-5326-bc9a-da515b7f8854) possui códigos [SKU:800466], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
+    "item_id": "f962e0f0-047e-5d02-929d-b84e6e2614bb",
+    "details": "Produto \"FILÉ DE PANGA SEM GORDURA GRANEL - JEAN VELEIRO\" (f962e0f0-047e-5d02-929d-b84e6e2614bb) possui códigos [SKU:398627], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
     "item_id": "9c0accc4-9fa9-5b52-9c53-c97d80127795",
     "details": "Produto \"FILÉ DE POLACA DO ALASCA (50 A 300G) IQF - SEAFOOD\" (9c0accc4-9fa9-5b52-9c53-c97d80127795) possui códigos [SKU:398817], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "f39b1a58-1979-5429-9749-e4dbf82fe11e",
+    "details": "Produto \"MAMINHA URUGUAIA (15KG) - TACUAREMBO\" (f39b1a58-1979-5429-9749-e4dbf82fe11e) possui códigos [SKU:385695], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -872,20 +1058,14 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "720249cd-aff8-5b8b-baea-b42c0b65ba5b",
-    "details": "Produto \"SOBREPALETA CONG SUI S/OSSO SD PVAR\" (720249cd-aff8-5b8b-baea-b42c0b65ba5b) possui códigos [SKU:173538], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
     "item_id": "4836f7ff-c3e6-5b9a-b5de-bcf4d1455a67",
     "details": "Produto \"FILÉ DE SAITHE COM PELE (ACIMA DE 2000G) GRANEL 10KG - SEAPRO\" (4836f7ff-c3e6-5b9a-b5de-bcf4d1455a67) possui códigos [SKU:398010], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "81ea7bb8-33be-5050-9ca2-253b56d5aa28",
-    "details": "Produto \"Picanha Fatiada Maturada Argentina Perdigão na Brasa - 200 a 350g\" (81ea7bb8-33be-5050-9ca2-253b56d5aa28) possui códigos [SKU:165785], mas NENHUM EAN numérico válido!"
+    "item_id": "720249cd-aff8-5b8b-baea-b42c0b65ba5b",
+    "details": "Produto \"SOBREPALETA CONG SUI S/OSSO SD PVAR\" (720249cd-aff8-5b8b-baea-b42c0b65ba5b) possui códigos [SKU:173538], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -902,20 +1082,26 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "45ce4dee-4554-5b53-ad81-3b83fa3519e3",
-    "details": "Produto \"PICANHA B (ACIMA DE 1,4KG) URUGUAIA - LAS PIEDRAS\" (45ce4dee-4554-5b53-ad81-3b83fa3519e3) possui códigos [SKU:383375], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
     "item_id": "686fd736-b51e-56c4-a8b0-01dcf599ec75",
     "details": "Produto \"Coração Alcatra Red Uruguaia Sadia Bassi\" (686fd736-b51e-56c4-a8b0-01dcf599ec75) possui códigos [SKU:163820], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
+    "item_id": "45ce4dee-4554-5b53-ad81-3b83fa3519e3",
+    "details": "Produto \"PICANHA B (ACIMA DE 1,4KG) URUGUAIA - LAS PIEDRAS\" (45ce4dee-4554-5b53-ad81-3b83fa3519e3) possui códigos [SKU:383375], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
     "item_id": "e85ce5f2-1c36-51ec-a5ba-2f3927f070a6",
     "details": "Produto \"PICANHA A URUGUAIA (1,0 A 1,3KG) - NIREA\" (e85ce5f2-1c36-51ec-a5ba-2f3927f070a6) possui códigos [SKU:392548], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "81ea7bb8-33be-5050-9ca2-253b56d5aa28",
+    "details": "Produto \"Picanha Fatiada Maturada Argentina Perdigão na Brasa - 200 a 350g\" (81ea7bb8-33be-5050-9ca2-253b56d5aa28) possui códigos [SKU:165785], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -932,6 +1118,12 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
+    "item_id": "2fd52b2a-8a7b-535f-88c5-d56d1db2a518",
+    "details": "Produto \"CAVALINHA INTEIRA GRANEL (15KG) - LUZITANIA\" (2fd52b2a-8a7b-535f-88c5-d56d1db2a518) possui códigos [SKU:398917], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
     "item_id": "42f6f606-9abe-54b1-8652-fb1e88fac11b",
     "details": "Produto \"FILÉ DE MERLUZA INTERFOLHADO (60 A 200G) - ARGENPESCA\" (42f6f606-9abe-54b1-8652-fb1e88fac11b) possui códigos [SKU:398938], mas NENHUM EAN numérico válido!"
   },
@@ -940,12 +1132,6 @@
     "severity": "CRITICAL",
     "item_id": "39d3e68c-be69-53a6-9436-7417114e7777",
     "details": "Produto \"FILÉ DE TILÁPIA (140 A 200G) SEM PELE (10KG) - MARFREE\" (39d3e68c-be69-53a6-9436-7417114e7777) possui códigos [SKU:396552], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "2fd52b2a-8a7b-535f-88c5-d56d1db2a518",
-    "details": "Produto \"CAVALINHA INTEIRA GRANEL (15KG) - LUZITANIA\" (2fd52b2a-8a7b-535f-88c5-d56d1db2a518) possui códigos [SKU:398917], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -1040,12 +1226,6 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "872c7055-007c-5249-98c2-d2729a7ca5f5",
-    "details": "Produto \"Bacon Defumado Manta Perdigão 14kg -Caixa c/4\" (872c7055-007c-5249-98c2-d2729a7ca5f5) possui códigos [SKU:786284], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
     "item_id": "7848bf74-4f01-5a77-8ca3-2b59377be6ab",
     "details": "Produto \"COSTELA DO DIANTEIRO CANADA - 1953\" (7848bf74-4f01-5a77-8ca3-2b59377be6ab) possui códigos [SKU:397274], mas NENHUM EAN numérico válido!"
   },
@@ -1064,14 +1244,20 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "5d28d7b2-32c0-5e59-9669-889ffb2c12ef",
-    "details": "Produto \"COXA E SOBRECOXA ENVELOPADA PACOTE- LAR\" (5d28d7b2-32c0-5e59-9669-889ffb2c12ef) possui códigos [SKU:393412, DUN:17896419719974], mas NENHUM EAN numérico válido!"
+    "item_id": "872c7055-007c-5249-98c2-d2729a7ca5f5",
+    "details": "Produto \"Bacon Defumado Manta Perdigão 14kg -Caixa c/4\" (872c7055-007c-5249-98c2-d2729a7ca5f5) possui códigos [SKU:786284], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
     "item_id": "ff3998cb-0f01-5ccf-a4a5-ccc630de0a99",
     "details": "Produto \"Pernil Cordeiro Stinco Nirea\" (ff3998cb-0f01-5ccf-a4a5-ccc630de0a99) possui códigos [SKU:771494], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "5d28d7b2-32c0-5e59-9669-889ffb2c12ef",
+    "details": "Produto \"COXA E SOBRECOXA ENVELOPADA PACOTE- LAR\" (5d28d7b2-32c0-5e59-9669-889ffb2c12ef) possui códigos [SKU:393412, DUN:17896419719974], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -1112,14 +1298,14 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "abf1d567-143d-527e-9e4b-9afa6df863f4",
-    "details": "Produto \"PICANHA A FEEDLOT (1,0 A 1,4KG) URUGUAIA - LAS PIEDRAS\" (abf1d567-143d-527e-9e4b-9afa6df863f4) possui códigos [SKU:383373], mas NENHUM EAN numérico válido!"
+    "item_id": "f2e895c7-b358-568d-8048-8b930b3c10de",
+    "details": "Produto \"Lombo Suíno Fatiado Sadia 800g - Caixa c/10\" (f2e895c7-b358-568d-8048-8b930b3c10de) possui códigos [SKU:757086], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "f2e895c7-b358-568d-8048-8b930b3c10de",
-    "details": "Produto \"Lombo Suíno Fatiado Sadia 800g - Caixa c/10\" (f2e895c7-b358-568d-8048-8b930b3c10de) possui códigos [SKU:757086], mas NENHUM EAN numérico válido!"
+    "item_id": "abf1d567-143d-527e-9e4b-9afa6df863f4",
+    "details": "Produto \"PICANHA A FEEDLOT (1,0 A 1,4KG) URUGUAIA - LAS PIEDRAS\" (abf1d567-143d-527e-9e4b-9afa6df863f4) possui códigos [SKU:383373], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -1148,14 +1334,14 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "3a0934b1-97a6-5d59-8da3-265da3ba2d1f",
-    "details": "Produto \"PICANHA B URUGUAIA - LAS MORAS\" (3a0934b1-97a6-5d59-8da3-265da3ba2d1f) possui códigos [SKU:350184], mas NENHUM EAN numérico válido!"
+    "item_id": "b73a3420-fed7-5e53-ac4f-f33b5b3e3abe",
+    "details": "Produto \"PICANHA A SEM PELE MATURADA (ACIMA DE 1,3KG) URUGUAIA - FRIGOYI\" (b73a3420-fed7-5e53-ac4f-f33b5b3e3abe) possui códigos [SKU:363735], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "b73a3420-fed7-5e53-ac4f-f33b5b3e3abe",
-    "details": "Produto \"PICANHA A SEM PELE MATURADA (ACIMA DE 1,3KG) URUGUAIA - FRIGOYI\" (b73a3420-fed7-5e53-ac4f-f33b5b3e3abe) possui códigos [SKU:363735], mas NENHUM EAN numérico válido!"
+    "item_id": "3a0934b1-97a6-5d59-8da3-265da3ba2d1f",
+    "details": "Produto \"PICANHA B URUGUAIA - LAS MORAS\" (3a0934b1-97a6-5d59-8da3-265da3ba2d1f) possui códigos [SKU:350184], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -1172,18 +1358,6 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "55082f2a-ef4f-5916-a4ed-47f8ee2fe126",
-    "details": "Produto \"COSTELA SUÍNA SPECIAL LINE - SEARA\" (55082f2a-ef4f-5916-a4ed-47f8ee2fe126) possui códigos [SKU:350517, DUN:17894904009197], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "94faf7f0-469b-5232-90cf-5293571167ea",
-    "details": "Produto \"LINGUIÇA CALABRESA CURVA PACOTE (2,5KG) - SEARA\" (94faf7f0-469b-5232-90cf-5293571167ea) possui códigos [SKU:350519, DUN:17894904009746], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
     "item_id": "649d9ff2-6ecf-5881-b16b-fd967625d124",
     "details": "Produto \"FILÉ DE MERLUZA SEM PELE (60 A 200G) INTERFOLHADO - PEIXES BRASIL\" (649d9ff2-6ecf-5881-b16b-fd967625d124) possui códigos [SKU:386277], mas NENHUM EAN numérico válido!"
   },
@@ -1196,26 +1370,14 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "2c21f470-ef12-5e28-a05d-21548fe8bc62",
-    "details": "Produto \"PICANHA B (ABAIXO DE 1,6KG) ARGENTINA - ARREBEEF\" (2c21f470-ef12-5e28-a05d-21548fe8bc62) possui códigos [SKU:351487], mas NENHUM EAN numérico válido!"
+    "item_id": "55082f2a-ef4f-5916-a4ed-47f8ee2fe126",
+    "details": "Produto \"COSTELA SUÍNA SPECIAL LINE - SEARA\" (55082f2a-ef4f-5916-a4ed-47f8ee2fe126) possui códigos [SKU:350517, DUN:17894904009197], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "2461b0e2-9413-5282-a12a-918dd11a8712",
-    "details": "Produto \"PICANHA B (ACIMA DE 1,6KG) ARGENTINA - ARREBEEF\" (2461b0e2-9413-5282-a12a-918dd11a8712) possui códigos [SKU:351488], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "f3a99232-d3b3-5b56-a4c8-fcb237ede8b6",
-    "details": "Produto \"BRÓCOLIS (2KG) - GRANO\" (f3a99232-d3b3-5b56-a4c8-fcb237ede8b6) possui códigos [SKU:366489], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "8d443ad4-0db7-54ac-af01-cc385a04218b",
-    "details": "Produto \"FILÉ DE SALMÃO COHO PREMIUM A VÁCUO (1500 A 2000G) - FRUMAR\" (8d443ad4-0db7-54ac-af01-cc385a04218b) possui códigos [SKU:386891], mas NENHUM EAN numérico válido!"
+    "item_id": "94faf7f0-469b-5232-90cf-5293571167ea",
+    "details": "Produto \"LINGUIÇA CALABRESA CURVA PACOTE (2,5KG) - SEARA\" (94faf7f0-469b-5232-90cf-5293571167ea) possui códigos [SKU:350519, DUN:17894904009746], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -1232,8 +1394,38 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "4c1815d5-3dba-5c7f-bae6-ab6c5db9447a",
-    "details": "Produto \"PICANHA A URUGUAIA (1,0 A 1,3KG) - NIREA\" (4c1815d5-3dba-5c7f-bae6-ab6c5db9447a) possui códigos [SKU:392546], mas NENHUM EAN numérico válido!"
+    "item_id": "f3a99232-d3b3-5b56-a4c8-fcb237ede8b6",
+    "details": "Produto \"BRÓCOLIS (2KG) - GRANO\" (f3a99232-d3b3-5b56-a4c8-fcb237ede8b6) possui códigos [SKU:366489], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "2c21f470-ef12-5e28-a05d-21548fe8bc62",
+    "details": "Produto \"PICANHA B (ABAIXO DE 1,6KG) ARGENTINA - ARREBEEF\" (2c21f470-ef12-5e28-a05d-21548fe8bc62) possui códigos [SKU:351487], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "2461b0e2-9413-5282-a12a-918dd11a8712",
+    "details": "Produto \"PICANHA B (ACIMA DE 1,6KG) ARGENTINA - ARREBEEF\" (2461b0e2-9413-5282-a12a-918dd11a8712) possui códigos [SKU:351488], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "9385065f-ee3d-5764-bfcf-e03b449e79da",
+    "details": "Produto \"SOBRECOXA PACOTE IQF (1KG) - SEARA\" (9385065f-ee3d-5764-bfcf-e03b449e79da) possui códigos [SKU:368825, DUN:17894904197719], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "8d443ad4-0db7-54ac-af01-cc385a04218b",
+    "details": "Produto \"FILÉ DE SALMÃO COHO PREMIUM A VÁCUO (1500 A 2000G) - FRUMAR\" (8d443ad4-0db7-54ac-af01-cc385a04218b) possui códigos [SKU:386891], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "588698e8-eed9-5e0f-aa89-65eea07a6e34",
+    "details": "Produto \"PRESUNTO COZIDO OVAL - REZENDE\" (588698e8-eed9-5e0f-aa89-65eea07a6e34) possui códigos [SKU:370766, DUN:17894904578150], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -1244,14 +1436,14 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "79aea900-6562-5dfd-960e-18d0aa9e408f",
-    "details": "Produto \"FILÉ DE PEITO PACOTE IQF - SEARA\" (79aea900-6562-5dfd-960e-18d0aa9e408f) possui códigos [DUN:17894904792303], mas NENHUM EAN numérico válido!"
+    "item_id": "4c1815d5-3dba-5c7f-bae6-ab6c5db9447a",
+    "details": "Produto \"PICANHA A URUGUAIA (1,0 A 1,3KG) - NIREA\" (4c1815d5-3dba-5c7f-bae6-ab6c5db9447a) possui códigos [SKU:392546], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "588698e8-eed9-5e0f-aa89-65eea07a6e34",
-    "details": "Produto \"PRESUNTO COZIDO OVAL - REZENDE\" (588698e8-eed9-5e0f-aa89-65eea07a6e34) possui códigos [DUN:17894904578150], mas NENHUM EAN numérico válido!"
+    "item_id": "79aea900-6562-5dfd-960e-18d0aa9e408f",
+    "details": "Produto \"FILÉ DE PEITO PACOTE IQF - SEARA\" (79aea900-6562-5dfd-960e-18d0aa9e408f) possui códigos [DUN:17894904792303], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -1264,6 +1456,18 @@
     "severity": "CRITICAL",
     "item_id": "a9ba90d5-c891-5ba4-86c2-d37494ff451d",
     "details": "Produto \"Torta Tender com Cream Cheese e Alho Poró Sadia 500 g\" (a9ba90d5-c891-5ba4-86c2-d37494ff451d) possui códigos [SKU:175459], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "88333f22-3c16-52f4-8466-da7dbba6040d",
+    "details": "Produto \"CORAÇÃO DE FRANGO ARGENTINA PACOTE (1KG) - POLLOLIN\" (88333f22-3c16-52f4-8466-da7dbba6040d) possui códigos [SKU:376026], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "877f1448-82bf-517b-80c6-949cc60f78d5",
+    "details": "Produto \"Fralda Maturado Red Sadia Bassi Stars\" (877f1448-82bf-517b-80c6-949cc60f78d5) possui códigos [SKU:5801023], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -1282,18 +1486,6 @@
     "severity": "CRITICAL",
     "item_id": "23c293f1-7d76-5b2f-a698-f07ec3be5b5a",
     "details": "Produto \"FILÉ DE PEITO BANDEJA (1KG) - LAR\" (23c293f1-7d76-5b2f-a698-f07ec3be5b5a) possui códigos [SKU:395876], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "88333f22-3c16-52f4-8466-da7dbba6040d",
-    "details": "Produto \"CORAÇÃO DE FRANGO ARGENTINA PACOTE (1KG) - POLLOLIN\" (88333f22-3c16-52f4-8466-da7dbba6040d) possui códigos [SKU:376026], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "877f1448-82bf-517b-80c6-949cc60f78d5",
-    "details": "Produto \"Fralda Maturado Red Sadia Bassi Stars\" (877f1448-82bf-517b-80c6-949cc60f78d5) possui códigos [SKU:5801023], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -1352,18 +1544,6 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "7bf9ae26-9955-5a7b-8c40-d106e2473e22",
-    "details": "Produto \"COXINHA DA ASA PACOTE - LAR\" (7bf9ae26-9955-5a7b-8c40-d106e2473e22) possui códigos [SKU:364395], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "f4d8ac36-44b7-5252-9699-facb3b4b84f3",
-    "details": "Produto \"PICANHA B (ABAIXO DE 1,4KG) - LAS PIEDRAS\" (f4d8ac36-44b7-5252-9699-facb3b4b84f3) possui códigos [SKU:383374], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
     "item_id": "86f1f73e-b910-5828-8253-e1f4ebd2c5d8",
     "details": "Produto \"Picanha Importado Kilcoy\" (86f1f73e-b910-5828-8253-e1f4ebd2c5d8) possui códigos [SKU:771512], mas NENHUM EAN numérico válido!"
   },
@@ -1372,6 +1552,18 @@
     "severity": "CRITICAL",
     "item_id": "2602e20e-ffe5-5422-9e5e-71397c710d68",
     "details": "Produto \"COSTELA SUI CONG PERD PVAR\" (2602e20e-ffe5-5422-9e5e-71397c710d68) possui códigos [SKU:174813], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "7bf9ae26-9955-5a7b-8c40-d106e2473e22",
+    "details": "Produto \"COXINHA DA ASA PACOTE - LAR\" (7bf9ae26-9955-5a7b-8c40-d106e2473e22) possui códigos [SKU:364395], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "f4d8ac36-44b7-5252-9699-facb3b4b84f3",
+    "details": "Produto \"PICANHA B (ABAIXO DE 1,4KG) - LAS PIEDRAS\" (f4d8ac36-44b7-5252-9699-facb3b4b84f3) possui códigos [SKU:383374], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -1406,6 +1598,12 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
+    "item_id": "ff0ec493-fb9b-5ad6-bb74-3247175bc769",
+    "details": "Produto \"FILÉ DE TILÁPIA GRANEL (15KG) - MARFRESCO\" (ff0ec493-fb9b-5ad6-bb74-3247175bc769) possui códigos [SKU:395099], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
     "item_id": "ee4c5a41-8a04-5383-a122-e0ef1faca89b",
     "details": "Produto \"MILHO DOCE PACOTE (2KG) - GRANO\" (ee4c5a41-8a04-5383-a122-e0ef1faca89b) possui códigos [SKU:358489], mas NENHUM EAN numérico válido!"
   },
@@ -1414,12 +1612,6 @@
     "severity": "CRITICAL",
     "item_id": "19adce26-340e-5cb2-ba51-859ae7057431",
     "details": "Produto \"CARRÉ SUÍNO COM OSSO - FRIELLA\" (19adce26-340e-5cb2-ba51-859ae7057431) possui códigos [SKU:363572], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "ff0ec493-fb9b-5ad6-bb74-3247175bc769",
-    "details": "Produto \"FILÉ DE TILÁPIA GRANEL (15KG) - MARFRESCO\" (ff0ec493-fb9b-5ad6-bb74-3247175bc769) possui códigos [SKU:395099], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -1484,14 +1676,26 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
+    "item_id": "ade37e4d-9808-5cd3-a50f-27b7f82a6759",
+    "details": "Produto \"POLACA DO ALASCA DESSALGADA DESFIADA (5KG) - MAR ALTO\" (ade37e4d-9808-5cd3-a50f-27b7f82a6759) possui códigos [SKU:395117], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
     "item_id": "6fa35961-21ac-5024-b3db-82c0cf2a5f57",
     "details": "Produto \"FILÉ DE MERLUZA (60 A 200G) SEM PELE INTERFOLHADO - DO CHEF\" (6fa35961-21ac-5024-b3db-82c0cf2a5f57) possui códigos [SKU:381616], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "ade37e4d-9808-5cd3-a50f-27b7f82a6759",
-    "details": "Produto \"POLACA DO ALASCA DESSALGADA DESFIADA (5KG) - MAR ALTO\" (ade37e4d-9808-5cd3-a50f-27b7f82a6759) possui códigos [SKU:395117], mas NENHUM EAN numérico válido!"
+    "item_id": "d15496fe-773d-5c63-9033-0f09eeaaf408",
+    "details": "Produto \"PICANHA A ARGENTINA (ACIMA DE 1,3KG) - ARREBEEF\" (d15496fe-773d-5c63-9033-0f09eeaaf408) possui códigos [SKU:395462], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "566c2db8-251e-596e-a12b-73897eb40e17",
+    "details": "Produto \"Raquete Maturado Red Sadia Bassi Stars - 1,2kg\" (566c2db8-251e-596e-a12b-73897eb40e17) possui códigos [SKU:5801011], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -1520,18 +1724,6 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "d15496fe-773d-5c63-9033-0f09eeaaf408",
-    "details": "Produto \"PICANHA A ARGENTINA (ACIMA DE 1,3KG) - ARREBEEF\" (d15496fe-773d-5c63-9033-0f09eeaaf408) possui códigos [SKU:395462], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "566c2db8-251e-596e-a12b-73897eb40e17",
-    "details": "Produto \"Raquete Maturado Red Sadia Bassi Stars - 1,2kg\" (566c2db8-251e-596e-a12b-73897eb40e17) possui códigos [SKU:5801011], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
     "item_id": "4f7ccae8-4a5f-597a-8716-6161259e5134",
     "details": "Produto \"FILÉ DE COSTELA MATURADA FEEDLOT (ACIMA DE 2,5KG) URUGUAIA - LAS PIEDRAS\" (4f7ccae8-4a5f-597a-8716-6161259e5134) possui códigos [SKU:367263], mas NENHUM EAN numérico válido!"
   },
@@ -1556,6 +1748,18 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
+    "item_id": "5b8e0adc-90fc-5aac-a249-213e46ac89a0",
+    "details": "Produto \"LINGUIÇA BOVINA (300G) - MATURATTA\" (5b8e0adc-90fc-5aac-a249-213e46ac89a0) possui códigos [SKU:396682], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "f301a199-7800-5b65-aec8-35d0b936ecf5",
+    "details": "Produto \"FILÉ DE PANGA PREMIUM INTERFOLHADO (5KG) - DO CHEF\" (f301a199-7800-5b65-aec8-35d0b936ecf5) possui códigos [SKU:396685], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
     "item_id": "3c9a1c90-916d-5f1b-88ca-52b73ebec2fa",
     "details": "Produto \"LINGUIÇA DEFUMADA PACOTE (2,5KG) - REZENDE\" (3c9a1c90-916d-5f1b-88ca-52b73ebec2fa) possui códigos [SKU:368741, DUN:17894904578167], mas NENHUM EAN numérico válido!"
   },
@@ -1574,26 +1778,14 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "5b8e0adc-90fc-5aac-a249-213e46ac89a0",
-    "details": "Produto \"LINGUIÇA BOVINA (300G) - MATURATTA\" (5b8e0adc-90fc-5aac-a249-213e46ac89a0) possui códigos [SKU:396682], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "f301a199-7800-5b65-aec8-35d0b936ecf5",
-    "details": "Produto \"FILÉ DE PANGA PREMIUM INTERFOLHADO (5KG) - DO CHEF\" (f301a199-7800-5b65-aec8-35d0b936ecf5) possui códigos [SKU:396685], mas NENHUM EAN numérico válido!"
+    "item_id": "3a9bd0e3-c2d5-5ed3-952b-43e0fa1c02a6",
+    "details": "Produto \"COXINHA DA ASA TEMPERADA PACOTE (700G) - LAR\" (3a9bd0e3-c2d5-5ed3-952b-43e0fa1c02a6) possui códigos [SKU:397056], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
     "item_id": "fd9c84db-c5a0-5fd8-a23e-a7a365721ba6",
     "details": "Produto \"FILÉZINHO (SASSAMI) IQF PACOTE 1KG - SEARA\" (fd9c84db-c5a0-5fd8-a23e-a7a365721ba6) possui códigos [SKU:368826, DUN:17894904197733], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "3a9bd0e3-c2d5-5ed3-952b-43e0fa1c02a6",
-    "details": "Produto \"COXINHA DA ASA TEMPERADA PACOTE (700G) - LAR\" (3a9bd0e3-c2d5-5ed3-952b-43e0fa1c02a6) possui códigos [SKU:397056], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -1658,14 +1850,14 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "5d4880c2-79a8-5e08-8e76-9758bcb99f67",
-    "details": "Produto \"PICANHA A ANGUS FEEDLOT MATURADA (1,0 A 1,4KG) URUGUAIA - LAS PIEDRAS\" (5d4880c2-79a8-5e08-8e76-9758bcb99f67) possui códigos [SKU:377034], mas NENHUM EAN numérico válido!"
+    "item_id": "33700cc9-5780-5dea-9c68-121e908ded48",
+    "details": "Produto \"PICANHA ARGENTINA (1,2 A 1,4KG) - FB MEAT\" (33700cc9-5780-5dea-9c68-121e908ded48) possui códigos [SKU:395548], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "33700cc9-5780-5dea-9c68-121e908ded48",
-    "details": "Produto \"PICANHA ARGENTINA (1,2 A 1,4KG) - FB MEAT\" (33700cc9-5780-5dea-9c68-121e908ded48) possui códigos [SKU:395548], mas NENHUM EAN numérico válido!"
+    "item_id": "5d4880c2-79a8-5e08-8e76-9758bcb99f67",
+    "details": "Produto \"PICANHA A ANGUS FEEDLOT MATURADA (1,0 A 1,4KG) URUGUAIA - LAS PIEDRAS\" (5d4880c2-79a8-5e08-8e76-9758bcb99f67) possui códigos [SKU:377034], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -1682,14 +1874,14 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "1508d77c-a03f-5663-ad62-5caab75fc17a",
-    "details": "Produto \"BRÓCOLIS PACOTE (1,05KG) - DO CHEF\" (1508d77c-a03f-5663-ad62-5caab75fc17a) possui códigos [SKU:398052], mas NENHUM EAN numérico válido!"
+    "item_id": "612bdd0f-edaf-51a2-855c-bb5e25fa1421",
+    "details": "Produto \"BACALHAU SAITHE (16 A 20) (25KG) - FJORDLAKS\" (612bdd0f-edaf-51a2-855c-bb5e25fa1421) possui códigos [SKU:398051], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "612bdd0f-edaf-51a2-855c-bb5e25fa1421",
-    "details": "Produto \"BACALHAU SAITHE (16 A 20) (25KG) - FJORDLAKS\" (612bdd0f-edaf-51a2-855c-bb5e25fa1421) possui códigos [SKU:398051], mas NENHUM EAN numérico válido!"
+    "item_id": "1508d77c-a03f-5663-ad62-5caab75fc17a",
+    "details": "Produto \"BRÓCOLIS PACOTE (1,05KG) - DO CHEF\" (1508d77c-a03f-5663-ad62-5caab75fc17a) possui códigos [SKU:398052], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -1718,6 +1910,12 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
+    "item_id": "db655fc5-8aa5-5025-8a1d-74ed829b49f6",
+    "details": "Produto \"Torta Chester com Calabresa e Molho Sabor Cheddar 500 g\" (db655fc5-8aa5-5025-8a1d-74ed829b49f6) possui códigos [SKU:175458], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
     "item_id": "6e7a0a1f-b63f-5fba-8187-658ebe8249d5",
     "details": "Produto \"CORAÇÃO DE FRANGO PACOTE (700G) - LAR\" (6e7a0a1f-b63f-5fba-8187-658ebe8249d5) possui códigos [SKU:390873], mas NENHUM EAN numérico válido!"
   },
@@ -1725,13 +1923,7 @@
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
     "item_id": "db6a58ea-39bb-5f35-af35-ad8800076119",
-    "details": "Produto \"LINGUIÇA DE FRANGO GROSSA - LAR\" (db6a58ea-39bb-5f35-af35-ad8800076119) possui códigos [SKU:390888], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "db655fc5-8aa5-5025-8a1d-74ed829b49f6",
-    "details": "Produto \"Torta Chester com Calabresa e Molho Sabor Cheddar 500 g\" (db655fc5-8aa5-5025-8a1d-74ed829b49f6) possui códigos [SKU:175458], mas NENHUM EAN numérico válido!"
+    "details": "Produto \"LINGUIÇA DE FRANGO GROSSA (5KG) - LAR\" (db6a58ea-39bb-5f35-af35-ad8800076119) possui códigos [SKU:390888], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -1754,6 +1946,12 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
+    "item_id": "4742f315-7f41-5de5-b9d0-7df69023e5ab",
+    "details": "Produto \"Ave Inteira Temperada Congelada Kidelli 3,6kg a 4,2 kg\" (4742f315-7f41-5de5-b9d0-7df69023e5ab) possui códigos [SKU:768594], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
     "item_id": "d46a27a0-785b-5c41-b942-ff515e430b65",
     "details": "Produto \"FILÉ DE SALMÃO A VÁCUO (1500 A 2000G) - PLANALTO\" (d46a27a0-785b-5c41-b942-ff515e430b65) possui códigos [SKU:378594], mas NENHUM EAN numérico válido!"
   },
@@ -1768,12 +1966,6 @@
     "severity": "CRITICAL",
     "item_id": "c27e7f90-06bc-5928-9fcb-4f59e9703dae",
     "details": "Produto \"FILÉ DE TILÁPIA PACOTE (800G) - PLANALTO\" (c27e7f90-06bc-5928-9fcb-4f59e9703dae) possui códigos [SKU:398539], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "4742f315-7f41-5de5-b9d0-7df69023e5ab",
-    "details": "Produto \"Ave Inteira Temperada Congelada Kidelli 3,6kg a 4,2 kg\" (4742f315-7f41-5de5-b9d0-7df69023e5ab) possui códigos [SKU:768594], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -1880,18 +2072,6 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "405ffdad-533d-505b-9eb6-2ecbb8ca3bbf",
-    "details": "Produto \"PICANHA A URUGUAIA FEEDLOT (ACIMA DE 1,8KG) - LAS PIEDRAS\" (405ffdad-533d-505b-9eb6-2ecbb8ca3bbf) possui códigos [SKU:395310], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "6bc8b214-dc13-5442-a119-33dad5f0c93a",
-    "details": "Produto \"PICANHA A URUGUAIA ANGUS BEEF (ACIMA DE 1,7KG) - LAS MORAS\" (6bc8b214-dc13-5442-a119-33dad5f0c93a) possui códigos [SKU:397957], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
     "item_id": "211ec649-d741-5a99-b154-3cfd08ae51d9",
     "details": "Produto \"ALCATRA (PICANHA) OVINA ABAIXO DE 350G - DO CHEF\" (211ec649-d741-5a99-b154-3cfd08ae51d9) possui códigos [SKU:398594], mas NENHUM EAN numérico válido!"
   },
@@ -1904,14 +2084,32 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "d0e82e4d-1c2d-563c-a148-cb8b8999c71f",
-    "details": "Produto \"BARRIGA SUÍNA - ALIBEM\" (d0e82e4d-1c2d-563c-a148-cb8b8999c71f) possui códigos [SKU:6890], mas NENHUM EAN numérico válido!"
+    "item_id": "405ffdad-533d-505b-9eb6-2ecbb8ca3bbf",
+    "details": "Produto \"PICANHA A URUGUAIA FEEDLOT (ACIMA DE 1,8KG) - LAS PIEDRAS\" (405ffdad-533d-505b-9eb6-2ecbb8ca3bbf) possui códigos [SKU:395310], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "6bc8b214-dc13-5442-a119-33dad5f0c93a",
+    "details": "Produto \"PICANHA A URUGUAIA ANGUS BEEF (ACIMA DE 1,7KG) - LAS MORAS\" (6bc8b214-dc13-5442-a119-33dad5f0c93a) possui códigos [SKU:397957], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
     "item_id": "b8fe745a-8ab9-5a85-bc2c-d0cf7c1421e7",
     "details": "Produto \"Filé de Merluza Interfolhado Sea Hg Marisco - 4,5kg\" (b8fe745a-8ab9-5a85-bc2c-d0cf7c1421e7) possui códigos [SKU:5800321], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "d0e82e4d-1c2d-563c-a148-cb8b8999c71f",
+    "details": "Produto \"BARRIGA SUÍNA - ALIBEM\" (d0e82e4d-1c2d-563c-a148-cb8b8999c71f) possui códigos [SKU:6890], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "a5502431-9c40-5052-b519-2f5b27d6e6f6",
+    "details": "Produto \"Steak Empanado 100g - 6kg 100g\" (a5502431-9c40-5052-b519-2f5b27d6e6f6) possui códigos [SKU:100212, DUN:17896419723476], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -1988,12 +2186,6 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "9466b4bd-4f6e-5c48-acd7-e7eb4975edd9",
-    "details": "Produto \"RETALHO COST SUI SALG PCT 0,5 A 1KG PD\" (9466b4bd-4f6e-5c48-acd7-e7eb4975edd9) possui códigos [SKU:173779], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
     "item_id": "9b5c3dbe-5905-59f6-9369-5ec93bfc608c",
     "details": "Produto \"FILÉ DE MERLUZA INTERFOLHADO SEM PELE (21KG) - SERMARSU\" (9b5c3dbe-5905-59f6-9369-5ec93bfc608c) possui códigos [SKU:398342], mas NENHUM EAN numérico válido!"
   },
@@ -2006,8 +2198,8 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "218d4818-8fe1-5351-a90a-efc6f6708578",
-    "details": "Produto \"FRANGO INT S/MIUDOS TEMP CONG PVAR SD\" (218d4818-8fe1-5351-a90a-efc6f6708578) possui códigos [SKU:171358], mas NENHUM EAN numérico válido!"
+    "item_id": "9466b4bd-4f6e-5c48-acd7-e7eb4975edd9",
+    "details": "Produto \"RETALHO COST SUI SALG PCT 0,5 A 1KG PD\" (9466b4bd-4f6e-5c48-acd7-e7eb4975edd9) possui códigos [SKU:173779], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -2018,14 +2210,14 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "02c6aa00-f38a-568a-a149-f0e72edd769e",
-    "details": "Produto \"Chester Azeite e Ervas 3,6 kg a 3,9 kg\" (02c6aa00-f38a-568a-a149-f0e72edd769e) possui códigos [SKU:161927], mas NENHUM EAN numérico válido!"
+    "item_id": "218d4818-8fe1-5351-a90a-efc6f6708578",
+    "details": "Produto \"FRANGO INT S/MIUDOS TEMP CONG PVAR SD\" (218d4818-8fe1-5351-a90a-efc6f6708578) possui códigos [SKU:171358], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "4fa5706a-9783-5322-a8ca-8e52115350d0",
-    "details": "Produto \"Bife De Lombo De Cordeiro Com Gordura Nirea\" (4fa5706a-9783-5322-a8ca-8e52115350d0) possui códigos [SKU:771504], mas NENHUM EAN numérico válido!"
+    "item_id": "02c6aa00-f38a-568a-a149-f0e72edd769e",
+    "details": "Produto \"Chester Azeite e Ervas 3,6 kg a 3,9 kg\" (02c6aa00-f38a-568a-a149-f0e72edd769e) possui códigos [SKU:161927], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -2048,14 +2240,14 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "7da8a23b-b6d9-546b-8569-86f7fd303e53",
-    "details": "Produto \"FILÉ DE MERLUZA SEM PELE IINTERFOLHADO (60 A 200G) - BOM PEIXE\" (7da8a23b-b6d9-546b-8569-86f7fd303e53) possui códigos [SKU:393815], mas NENHUM EAN numérico válido!"
+    "item_id": "bc646681-cd1f-5dcb-94b9-ae278e877ae7",
+    "details": "Produto \"COXA DE FRANGO - REAL ALIMENTOS\" (bc646681-cd1f-5dcb-94b9-ae278e877ae7) possui códigos [SKU:398756], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "bc646681-cd1f-5dcb-94b9-ae278e877ae7",
-    "details": "Produto \"COXA DE FRANGO - REAL ALIMENTOS\" (bc646681-cd1f-5dcb-94b9-ae278e877ae7) possui códigos [SKU:398756], mas NENHUM EAN numérico válido!"
+    "item_id": "7da8a23b-b6d9-546b-8569-86f7fd303e53",
+    "details": "Produto \"FILÉ DE MERLUZA SEM PELE IINTERFOLHADO (60 A 200G) - BOM PEIXE\" (7da8a23b-b6d9-546b-8569-86f7fd303e53) possui códigos [SKU:393815], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -2091,7 +2283,7 @@
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
     "item_id": "8a6ad90c-2586-58ac-88ce-30f52d9d9391",
-    "details": "Produto \"QUEIJO MUSSARELA (2KG) - NATVILLE\" (8a6ad90c-2586-58ac-88ce-30f52d9d9391) possui códigos [SKU:399476], mas NENHUM EAN numérico válido!"
+    "details": "Produto \"QUEIJO MUSSARELA (4KG) - NATVILLE\" (8a6ad90c-2586-58ac-88ce-30f52d9d9391) possui códigos [SKU:399476], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -2128,6 +2320,12 @@
     "severity": "CRITICAL",
     "item_id": "7295bc76-7153-59ed-be03-f1de99cb8724",
     "details": "Produto \"CARRÉ SUÍNO COM OSSO - ALIBEM\" (7295bc76-7153-59ed-be03-f1de99cb8724) possui códigos [SKU:364203], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "561f09e4-3920-53ae-b85a-87ddf578053d",
+    "details": "Produto \"CAÇÃO EM POSTA PACOTE (800G) - PLANALTO\" (561f09e4-3920-53ae-b85a-87ddf578053d) possui códigos [SKU:379369], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -2174,14 +2372,14 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "3544dab5-51ab-5819-b401-1a4bdad67daf",
-    "details": "Produto \"Peixinho Wagyu Importado Tacuarembó\" (3544dab5-51ab-5819-b401-1a4bdad67daf) possui códigos [SKU:800062], mas NENHUM EAN numérico válido!"
+    "item_id": "2eed80d6-1137-5bd7-a69d-2024ee665ef4",
+    "details": "Produto \"BACON SEM PELE - FRIELLA\" (2eed80d6-1137-5bd7-a69d-2024ee665ef4) possui códigos [SKU:364736], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "2eed80d6-1137-5bd7-a69d-2024ee665ef4",
-    "details": "Produto \"BACON SEM PELE - FRIELLA\" (2eed80d6-1137-5bd7-a69d-2024ee665ef4) possui códigos [SKU:364736], mas NENHUM EAN numérico válido!"
+    "item_id": "1be7f133-3ec9-5729-a904-8805f0f36edd",
+    "details": "Produto \"FILÉ DE MERLUZÃO (10KG) INTERFOLHADO - PORTO BELO\" (1be7f133-3ec9-5729-a904-8805f0f36edd) possui códigos [SKU:364822], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -2198,26 +2396,20 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "1be7f133-3ec9-5729-a904-8805f0f36edd",
-    "details": "Produto \"FILÉ DE MERLUZÃO (10KG) INTERFOLHADO - PORTO BELO\" (1be7f133-3ec9-5729-a904-8805f0f36edd) possui códigos [SKU:364822], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
     "item_id": "fdb8c11c-175c-55d2-bc27-78b729617309",
     "details": "Produto \"PEITO COM OSSO INDIVIDUAL PACOTE - LAR\" (fdb8c11c-175c-55d2-bc27-78b729617309) possui códigos [SKU:367717], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "7f710a5f-1a05-583e-abbb-02c24aca433e",
-    "details": "Produto \"MAMINHA (15KG) URUGUAIA - PANDO\" (7f710a5f-1a05-583e-abbb-02c24aca433e) possui códigos [SKU:368554], mas NENHUM EAN numérico válido!"
+    "item_id": "961170de-2542-5910-8977-c1f160afef50",
+    "details": "Produto \"Asa Inteira de Peru Perdigão Caixa 10kg -Caixa c/1\" (961170de-2542-5910-8977-c1f160afef50) possui códigos [SKU:522052], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "961170de-2542-5910-8977-c1f160afef50",
-    "details": "Produto \"Asa Inteira de Peru Perdigão Caixa 10kg -Caixa c/1\" (961170de-2542-5910-8977-c1f160afef50) possui códigos [SKU:522052], mas NENHUM EAN numérico válido!"
+    "item_id": "7f710a5f-1a05-583e-abbb-02c24aca433e",
+    "details": "Produto \"MAMINHA (15KG) URUGUAIA - PANDO\" (7f710a5f-1a05-583e-abbb-02c24aca433e) possui códigos [SKU:368554], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -2230,6 +2422,18 @@
     "severity": "CRITICAL",
     "item_id": "bc47d320-7146-546e-982e-9e4876bc1b5b",
     "details": "Produto \"MAMINHA URUGUAIA - NIREA\" (bc47d320-7146-546e-982e-9e4876bc1b5b) possui códigos [SKU:392542], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "e50cc813-f9f9-559d-92a7-169d565dc268",
+    "details": "Produto \"LINGUIÇA MISTA RETA COZIDA DEFUMADA (2,5KG) PACOTE - SEARA\" (e50cc813-f9f9-559d-92a7-169d565dc268) possui códigos [DUN:17894904009685, SKU:368814], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "d43aba6c-3b31-5a86-9cb1-e84af3ae07d1",
+    "details": "Produto \"COXA PACOTE IQF PACOTE - SEARA\" (d43aba6c-3b31-5a86-9cb1-e84af3ae07d1) possui códigos [SKU:370657, DUN:17894904197726], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -2252,18 +2456,6 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "e50cc813-f9f9-559d-92a7-169d565dc268",
-    "details": "Produto \"LINGUIÇA MISTA RETA COZIDA DEFUMADA PACOTE (2,5) - SEARA\" (e50cc813-f9f9-559d-92a7-169d565dc268) possui códigos [DUN:17894904009685, SKU:368814], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "d43aba6c-3b31-5a86-9cb1-e84af3ae07d1",
-    "details": "Produto \"COXA PACOTE IQF PACOTE - SEARA\" (d43aba6c-3b31-5a86-9cb1-e84af3ae07d1) possui códigos [SKU:370657, DUN:17894904197726], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
     "item_id": "491f97ce-917d-52fb-9d63-76be6cc71a4b",
     "details": "Produto \"Carré Suíno Sadia Caixa 20Kg -Caixa c/1\" (491f97ce-917d-52fb-9d63-76be6cc71a4b) possui códigos [SKU:514675], mas NENHUM EAN numérico válido!"
   },
@@ -2276,20 +2468,20 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "c298004e-5971-5392-880d-e34b9fe9277c",
-    "details": "Produto \"PALOMBETA INTEIRA GRANEL (15KG) - PORTO BELO PESCADOS\" (c298004e-5971-5392-880d-e34b9fe9277c) possui códigos [SKU:397124], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
     "item_id": "da0fe621-6cde-5bf0-9201-70b531c81b86",
     "details": "Produto \"BACALHAU SAITHE (25KG) - BRODRENE SPERRE\" (da0fe621-6cde-5bf0-9201-70b531c81b86) possui códigos [SKU:397162], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "3879de9d-fdb2-542c-8105-7cb25010c079",
-    "details": "Produto \"FRANGO À PASSARINHO PACOTE - SEARA\" (3879de9d-fdb2-542c-8105-7cb25010c079) possui códigos [SKU:374076, DUN:17894904985507], mas NENHUM EAN numérico válido!"
+    "item_id": "c298004e-5971-5392-880d-e34b9fe9277c",
+    "details": "Produto \"PALOMBETA INTEIRA GRANEL (15KG) - PORTO BELO PESCADOS\" (c298004e-5971-5392-880d-e34b9fe9277c) possui códigos [SKU:397124], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "84044300-15e7-5b1c-8a90-880974e43c78",
+    "details": "Produto \"CARRÉ OVINO - CASA BLANCA\" (84044300-15e7-5b1c-8a90-880974e43c78) possui códigos [SKU:398144], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -2300,26 +2492,26 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "96638bab-4fc4-5f7f-9652-f17a0d608e4d",
-    "details": "Produto \"FILÉ DE PEITO SEM SASSAMI ENVELOPADO PACOTE - LAR\" (96638bab-4fc4-5f7f-9652-f17a0d608e4d) possui códigos [SKU:374113, DUN:17896419720383], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "5e53ca6c-69f6-5dbb-9a8a-f08fc8c8307b",
-    "details": "Produto \"PEITO COM OSSO E COM PELE - BIG FRANGO\" (5e53ca6c-69f6-5dbb-9a8a-f08fc8c8307b) possui códigos [SKU:374289], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
     "item_id": "a9db7d6d-9d56-5aac-a65e-347c796f5ec1",
     "details": "Produto \"PICANHA B (1,0 A 1,3KG) URUGUAIA - NIREA EL RANCHO\" (a9db7d6d-9d56-5aac-a65e-347c796f5ec1) possui códigos [SKU:399009], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "84044300-15e7-5b1c-8a90-880974e43c78",
-    "details": "Produto \"CARRÉ OVINO - CASA BLANCA\" (84044300-15e7-5b1c-8a90-880974e43c78) possui códigos [SKU:398144], mas NENHUM EAN numérico válido!"
+    "item_id": "3879de9d-fdb2-542c-8105-7cb25010c079",
+    "details": "Produto \"FRANGO À PASSARINHO PACOTE - SEARA\" (3879de9d-fdb2-542c-8105-7cb25010c079) possui códigos [SKU:374076, DUN:17894904985507], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "96638bab-4fc4-5f7f-9652-f17a0d608e4d",
+    "details": "Produto \"FILÉ DE PEITO SEM SASSAMI ENVELOPADO PACOTE - LAR\" (96638bab-4fc4-5f7f-9652-f17a0d608e4d) possui códigos [DUN:17896419720383, SKU:374113], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "5e53ca6c-69f6-5dbb-9a8a-f08fc8c8307b",
+    "details": "Produto \"PEITO COM OSSO E COM PELE - BIG FRANGO\" (5e53ca6c-69f6-5dbb-9a8a-f08fc8c8307b) possui códigos [SKU:374289], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -2366,14 +2558,14 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "074a3ccb-c30c-508d-8d9e-a29ee8b0093f",
-    "details": "Produto \"MAIONESE SALADA BALDE (3KG)- SALADA\" (074a3ccb-c30c-508d-8d9e-a29ee8b0093f) possui códigos [SKU:391526, DUN:17894904271242], mas NENHUM EAN numérico válido!"
+    "item_id": "36dbb9fd-086e-598b-b037-4a3d6572fc4a",
+    "details": "Produto \"LOMBO SUÍNO PORCIONADO - SEARA\" (36dbb9fd-086e-598b-b037-4a3d6572fc4a) possui códigos [SKU:391855, DUN:17894904279347], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "36dbb9fd-086e-598b-b037-4a3d6572fc4a",
-    "details": "Produto \"LOMBO SUÍNO PORCIONADO - SEARA\" (36dbb9fd-086e-598b-b037-4a3d6572fc4a) possui códigos [SKU:391855, DUN:17894904279347], mas NENHUM EAN numérico válido!"
+    "item_id": "074a3ccb-c30c-508d-8d9e-a29ee8b0093f",
+    "details": "Produto \"MAIONESE SALADA BALDE (3KG)- SALADA\" (074a3ccb-c30c-508d-8d9e-a29ee8b0093f) possui códigos [SKU:391526, DUN:17894904271242], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -2396,8 +2588,8 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "bb72d78d-14ec-5d93-b0fc-49dbc8ca0fbf",
-    "details": "Produto \"PICANHA (ACIMA DE 1,3KG) PARAGUAIA - VICTÓRIA\" (bb72d78d-14ec-5d93-b0fc-49dbc8ca0fbf) possui códigos [SKU:397822], mas NENHUM EAN numérico válido!"
+    "item_id": "3f5f45f5-0711-54b9-adbe-8d2055804fbe",
+    "details": "Produto \"COXA DE FRANGO COM OSSO PACOTE - LAR\" (3f5f45f5-0711-54b9-adbe-8d2055804fbe) possui códigos [SKU:377021], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -2408,8 +2600,20 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
+    "item_id": "bb72d78d-14ec-5d93-b0fc-49dbc8ca0fbf",
+    "details": "Produto \"PICANHA (ACIMA DE 1,3KG) PARAGUAIA - VICTÓRIA\" (bb72d78d-14ec-5d93-b0fc-49dbc8ca0fbf) possui códigos [SKU:397822], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
     "item_id": "0b966114-2dae-5071-9c8a-1df560e8db90",
     "details": "Produto \"PICANHA B (1,3 A 1,6KG) URUGUAIA - NIREA EL RANCHO\" (0b966114-2dae-5071-9c8a-1df560e8db90) possui códigos [SKU:399010], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "766e130c-7a47-558c-a2f9-2a6a77c3db59",
+    "details": "Produto \"Filé de Peito Cx. de 15kg\" (766e130c-7a47-558c-a2f9-2a6a77c3db59) possui códigos [DUN:57891164157802, SKU:15780], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -2462,6 +2666,12 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
+    "item_id": "21769c4b-986a-5fc0-931c-eb9c957d6c79",
+    "details": "Produto \"Filé de Merluzão San Salvador - 100g\" (21769c4b-986a-5fc0-931c-eb9c957d6c79) possui códigos [SKU:5800302], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
     "item_id": "235f152e-621d-5fc3-8a85-9f46f614fef4",
     "details": "Produto \"PALETA OVINA COM OSSO - CASA BLANCA\" (235f152e-621d-5fc3-8a85-9f46f614fef4) possui códigos [SKU:398151], mas NENHUM EAN numérico válido!"
   },
@@ -2470,12 +2680,6 @@
     "severity": "CRITICAL",
     "item_id": "5c7cf3cc-80f4-5e44-bd79-4db645711864",
     "details": "Produto \"FILÉ DE PANGA SEM GORDURA PACOTE - JEAN VELEIRO\" (5c7cf3cc-80f4-5e44-bd79-4db645711864) possui códigos [SKU:398619], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "21769c4b-986a-5fc0-931c-eb9c957d6c79",
-    "details": "Produto \"Filé de Merluzão San Salvador - 100g\" (21769c4b-986a-5fc0-931c-eb9c957d6c79) possui códigos [SKU:5800302], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -2528,6 +2732,12 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
+    "item_id": "00702a27-3462-5510-99d9-4e17b1bb24d4",
+    "details": "Produto \"STEAK DE FRANGO (100G) - LAR\" (00702a27-3462-5510-99d9-4e17b1bb24d4) possui códigos [SKU:384998], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
     "item_id": "3f24ca6f-4990-563f-8b69-d4d4a7775aa3",
     "details": "Produto \"LINGUIÇA CHURRASCO PACOTE (800G) - LEBON\" (3f24ca6f-4990-563f-8b69-d4d4a7775aa3) possui códigos [DUN:17896589511774, SKU:384986], mas NENHUM EAN numérico válido!"
   },
@@ -2540,14 +2750,8 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "00702a27-3462-5510-99d9-4e17b1bb24d4",
-    "details": "Produto \"STEAK DE FRANGO (100G) - LAR\" (00702a27-3462-5510-99d9-4e17b1bb24d4) possui códigos [SKU:384998], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
     "item_id": "e92de5e0-e50d-55e5-9072-9a17c6cc7f9b",
-    "details": "Produto \"BISTECA SUÍNA (4 FATIAS) - SEARA\" (e92de5e0-e50d-55e5-9072-9a17c6cc7f9b) possui códigos [DUN:17894904279200, SKU:388683], mas NENHUM EAN numérico válido!"
+    "details": "Produto \"BISTECA SUÍNA (4 FATIAS) - SEARA\" (e92de5e0-e50d-55e5-9072-9a17c6cc7f9b) possui códigos [SKU:388683, DUN:17894904279200], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -2582,14 +2786,14 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "9858b21f-fe38-586c-a858-35bc27931c7e",
-    "details": "Produto \"SASSAMI DE FRANGO PACOTE - LAR\" (9858b21f-fe38-586c-a858-35bc27931c7e) possui códigos [SKU:392494, DUN:17896419720444], mas NENHUM EAN numérico válido!"
+    "item_id": "6988ce41-ba6d-5324-8e39-ee76999674b1",
+    "details": "Produto \"FILÉ DE TILÁPIA PACOTE (700G) - LAR\" (6988ce41-ba6d-5324-8e39-ee76999674b1) possui códigos [SKU:397323], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "6988ce41-ba6d-5324-8e39-ee76999674b1",
-    "details": "Produto \"FILÉ DE TILÁPIA PACOTE (700G) - LAR\" (6988ce41-ba6d-5324-8e39-ee76999674b1) possui códigos [SKU:397323], mas NENHUM EAN numérico válido!"
+    "item_id": "9858b21f-fe38-586c-a858-35bc27931c7e",
+    "details": "Produto \"SASSAMI DE FRANGO PACOTE - LAR\" (9858b21f-fe38-586c-a858-35bc27931c7e) possui códigos [SKU:392494, DUN:17896419720444], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -2606,14 +2810,26 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "ead16458-157c-5760-b238-83b8c57bed13",
-    "details": "Produto \"FILÉ DE POLACA DO ALASCA IQF - DO CHEF\" (ead16458-157c-5760-b238-83b8c57bed13) possui códigos [SKU:396756], mas NENHUM EAN numérico válido!"
+    "item_id": "99e36dc8-6883-55aa-94d1-49ba09f57285",
+    "details": "Produto \"MEIO DA ASA PACOTE - LAR\" (99e36dc8-6883-55aa-94d1-49ba09f57285) possui códigos [SKU:395578], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
     "item_id": "f873e276-4474-52fa-a96c-62e0f427d09a",
     "details": "Produto \"FILÉ DE COXA E SOBRECOXA COM PELE PACOTE IQF - SEARA\" (f873e276-4474-52fa-a96c-62e0f427d09a) possui códigos [DUN:17894904298515], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "ead16458-157c-5760-b238-83b8c57bed13",
+    "details": "Produto \"FILÉ DE POLACA DO ALASCA IQF - DO CHEF\" (ead16458-157c-5760-b238-83b8c57bed13) possui códigos [SKU:396756], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "584ac8e1-3a43-583e-a94c-333680bfa2ab",
+    "details": "Produto \"FILÉ MIGNON SUÍNO PORCIONADO - SEARA\" (584ac8e1-3a43-583e-a94c-333680bfa2ab) possui códigos [SKU:396895, DUN:17894904279378], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -2638,18 +2854,6 @@
     "severity": "CRITICAL",
     "item_id": "c22f85b8-7b5a-57e4-84f1-2aafca7ea1e3",
     "details": "Produto \"COSTELA DO DIANTEIRO CANADA - BLACK FRIBOI\" (c22f85b8-7b5a-57e4-84f1-2aafca7ea1e3) possui códigos [SKU:397266], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "c75f2544-974e-5fa0-9578-351ce0be7148",
-    "details": "Produto \"Picanha Maturada Uruguaia P Sadia Bassi - 1,4kg\" (c75f2544-974e-5fa0-9578-351ce0be7148) possui códigos [SKU:5800296], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "85348562-4229-55a0-990d-58f19c0f2993",
-    "details": "Produto \"Picanha Leve Sadia Bassi Stars - 1,2kg\" (85348562-4229-55a0-990d-58f19c0f2993) possui códigos [SKU:800045], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -2690,6 +2894,12 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
+    "item_id": "7e667188-7244-5941-a6ff-c91baad3d4af",
+    "details": "Produto \"MEIO PEITO SEM OSSO E SEM PELE PACOTE - LAR\" (7e667188-7244-5941-a6ff-c91baad3d4af) possui códigos [SKU:398604], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
     "item_id": "fa66e1aa-c8cb-569a-9b96-430f48839a39",
     "details": "Produto \"FILÉ DE SALMÃO SALAR PREMIUM- BRUMAR\" (fa66e1aa-c8cb-569a-9b96-430f48839a39) possui códigos [SKU:398628], mas NENHUM EAN numérico válido!"
   },
@@ -2709,13 +2919,7 @@
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
     "item_id": "bff1eb72-dc5b-51e6-9048-b69e4e8edfd8",
-    "details": "Produto \"FILÉ DE MERLUZÃO SEM PELE INTERFOLHADO - ARGENPESCA\" (bff1eb72-dc5b-51e6-9048-b69e4e8edfd8) possui códigos [SKU:375000], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
-    "item_id": "5431ff1d-4536-5de2-84ff-e9956dfdbceb",
-    "details": "Produto \"Lagarto Wagyu Importado Tacuarembó - 2,7kg\" (5431ff1d-4536-5de2-84ff-e9956dfdbceb) possui códigos [SKU:5800333], mas NENHUM EAN numérico válido!"
+    "details": "Produto \"FILÉ DE MERLUZÃO SEM PELE INTERFOLHADO (10KG) - ARGENPESCA\" (bff1eb72-dc5b-51e6-9048-b69e4e8edfd8) possui códigos [SKU:375000], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
@@ -2744,26 +2948,26 @@
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "50f06f3f-5ae1-5768-b363-d8043e6e542f",
-    "details": "Produto \"COXINHA DA ASA TEMPERADA IQF PACOTE (700G) - LAR\" (50f06f3f-5ae1-5768-b363-d8043e6e542f) possui códigos [SKU:393878], mas NENHUM EAN numérico válido!"
-  },
-  {
-    "category": "PRODUTO_SEM_EAN_NUMERICO",
-    "severity": "CRITICAL",
     "item_id": "ae939ba8-bfdc-52ac-8fbf-ad9efba33b69",
     "details": "Produto \"CORVINA EM POSTA GRANEL (15KG) - MARFRESCO\" (ae939ba8-bfdc-52ac-8fbf-ad9efba33b69) possui códigos [SKU:394074], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
-    "item_id": "5ef5bec9-570e-53f0-b834-a526c3ece95d",
-    "details": "Produto \"ASA DE FRANGO INDIVIDUAL (20KG) PACOTE - RICO\" (5ef5bec9-570e-53f0-b834-a526c3ece95d) possui códigos [SKU:394789], mas NENHUM EAN numérico válido!"
+    "item_id": "50f06f3f-5ae1-5768-b363-d8043e6e542f",
+    "details": "Produto \"COXINHA DA ASA TEMPERADA IQF PACOTE (700G) - LAR\" (50f06f3f-5ae1-5768-b363-d8043e6e542f) possui códigos [SKU:393878], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
     "severity": "CRITICAL",
     "item_id": "0766e727-5e21-528c-92d7-3104febe339b",
     "details": "Produto \"FILÉ DE PANGA SUPER PREMIUM IQF (10KG) - NINEFISH\" (0766e727-5e21-528c-92d7-3104febe339b) possui códigos [SKU:394397], mas NENHUM EAN numérico válido!"
+  },
+  {
+    "category": "PRODUTO_SEM_EAN_NUMERICO",
+    "severity": "CRITICAL",
+    "item_id": "5ef5bec9-570e-53f0-b834-a526c3ece95d",
+    "details": "Produto \"ASA DE FRANGO INDIVIDUAL (20KG) PACOTE - RICO\" (5ef5bec9-570e-53f0-b834-a526c3ece95d) possui códigos [SKU:394789], mas NENHUM EAN numérico válido!"
   },
   {
     "category": "PRODUTO_SEM_EAN_NUMERICO",
