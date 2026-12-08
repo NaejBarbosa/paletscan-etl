@@ -1,8 +1,11 @@
 import { execSync } from "child_process";
-import { createClient } from "@supabase/supabase-js";
-import dotenv from "dotenv";
+import {
+  getPrivilegedSupabaseClient,
+  loadEtlEnv,
+  resolveSupabaseCredentials,
+} from "../core/supabase_client";
 
-dotenv.config();
+loadEtlEnv();
 
 interface StageResult {
   id: string;
@@ -52,16 +55,55 @@ function formatDuration(totalSec: number): string {
   return parts.join(" ");
 }
 
+async function preflightSupabaseCheck(): Promise<{ ok: boolean; errorMsg?: string }> {
+  const resolved = resolveSupabaseCredentials();
+  if (!resolved.ok) {
+    return { ok: false, errorMsg: resolved.message };
+  }
+
+  try {
+    const supabase = getPrivilegedSupabaseClient("Preflight ETL");
+    const { error } = await supabase
+      .from("fabricantes")
+      .select("*", { count: "exact", head: true });
+
+    if (error) {
+      return {
+        ok: false,
+        errorMsg: `Falha de permissão/conexão no Supabase (${error.code || "ERR"}): ${error.message}`,
+      };
+    }
+    return { ok: true };
+  } catch (err: any) {
+    return { ok: false, errorMsg: err?.message || String(err) };
+  }
+}
+
 async function runPipeline() {
+  const skipScrape = process.argv.includes("--skip-scrape");
   const globalStart = new Date();
   const stages: StageResult[] = [];
 
   console.log("\x1b[1;36m────────────────────────────────────\x1b[0m");
-  console.log("\x1b[1;32m🚀 PALETSCAN ETL ── PIPELINE FULL\x1b[0m");
+  console.log(
+    skipScrape
+      ? "\x1b[1;32m🚀 PALETSCAN ETL ── RETOMADA PÓS-SCRAPE\x1b[0m"
+      : "\x1b[1;32m🚀 PALETSCAN ETL ── PIPELINE FULL\x1b[0m"
+  );
   console.log(` 📅 Momento Inicial: \x1b[1m${formatDateTime(globalStart)}\x1b[0m`);
   console.log("\x1b[1;36m────────────────────────────────────\x1b[0m\n");
 
-  const pipelineStages = [
+  const preflight = await preflightSupabaseCheck();
+  if (!preflight.ok) {
+    console.error("\x1b[1;31m❌ FALHA PRÉ-VOO (CREDENCIAIS / RLS SUPABASE):\x1b[0m");
+    console.error(`   ${preflight.errorMsg}\n`);
+    console.error(
+      "\x1b[1;33m💡 Abortando antes dos scrapers para evitar desperdício de tempo/rede.\x1b[0m"
+    );
+    process.exit(1);
+  }
+
+  const allPipelineStages = [
     {
       id: "scrape_all",
       name: "1. Scrapers Multi-Fornecedores",
@@ -93,6 +135,10 @@ async function runPipeline() {
       command: "npx tsx scripts/audit_database.ts",
     },
   ];
+
+  const pipelineStages = skipScrape
+    ? allPipelineStages.filter((s) => s.id !== "scrape_all")
+    : allPipelineStages;
 
   for (const stg of pipelineStages) {
     const sStart = new Date();
@@ -168,12 +214,11 @@ async function runPipeline() {
   }
   let fabDetails: FabDetail[] = [];
 
-  const supabaseUrl = process.env.SUPABASE_URL;
-  const supabaseKey = process.env.SUPABASE_KEY;
+  const resolvedStatsCreds = resolveSupabaseCredentials();
 
-  if (supabaseUrl && supabaseKey) {
+  if (resolvedStatsCreds.ok) {
     try {
-      const supabase = createClient(supabaseUrl, supabaseKey);
+      const supabase = getPrivilegedSupabaseClient("Relatório Final ETL");
       const { count: fab } = await supabase.from("fabricantes").select("*", { count: "exact", head: true });
       const { count: marca } = await supabase.from("marcas").select("*", { count: "exact", head: true });
       const { count: prod } = await supabase.from("produtos").select("*", { count: "exact", head: true });
@@ -282,11 +327,13 @@ async function runPipeline() {
     console.log(`│ ${nameCol} │ ${startCol} │ ${endCol} │ ${durCol} │${statusCol}│`);
   }
   console.log("├────────────────────────────────────┼──────────────┼──────────────┼──────────────┼────────┤");
+  const hasFailures = stages.some((s) => s.status === "ERRO");
   const totalLabel = "🏁 TEMPO TOTAL DO PIPELINE".padEnd(34);
   const totalStart = formatTime(globalStart).padEnd(12);
   const totalEnd = formatTime(globalEnd).padEnd(12);
   const totalDur = totalDurationStr.padStart(12);
-  console.log(`│ \x1b[1m${totalLabel}\x1b[0m │ \x1b[1m${totalStart}\x1b[0m │ \x1b[1m${totalEnd}\x1b[0m │ \x1b[1;33m${totalDur}\x1b[0m │ \x1b[1;32m  ✔ OK \x1b[0m│`);
+  const totalStatusBadge = hasFailures ? "\x1b[1;31m ❌ ERRO\x1b[0m" : "\x1b[1;32m  ✔ OK \x1b[0m";
+  console.log(`│ \x1b[1m${totalLabel}\x1b[0m │ \x1b[1m${totalStart}\x1b[0m │ \x1b[1m${totalEnd}\x1b[0m │ \x1b[1;33m${totalDur}\x1b[0m │${totalStatusBadge}│`);
   console.log("└────────────────────────────────────┴──────────────┴──────────────┴──────────────┴────────┘\n");
 
   console.log("\x1b[1;36m────────────────────────────────────────────────────────────────────────\x1b[0m");
@@ -399,7 +446,6 @@ async function runPipeline() {
   console.log(` ⏱️  Tempo Total Decorrido   : \x1b[1;33m${totalDurationStr}\x1b[0m`);
   console.log("\x1b[1;36m────────────────────────────────────────────────────────────────────────\x1b[0m");
 
-  const hasFailures = stages.some((s) => s.status === "ERRO");
   if (hasFailures) {
     console.log("\x1b[1;31m❌ PIPELINE FINALIZADO COM FALHAS!\x1b[0m");
     console.log("\x1b[1;36m────────────────────────────────────────────────────────────────────────\x1b[0m");

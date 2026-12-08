@@ -1,10 +1,9 @@
-import { config } from 'dotenv';
-config();
-import { createClient } from '@supabase/supabase-js';
+import { getPrivilegedSupabaseClient, loadEtlEnv } from '../core/supabase_client';
 
-const supabase = createClient(process.env.SUPABASE_URL!, process.env.SUPABASE_KEY!);
+loadEtlEnv();
 
 async function sanearSupabase() {
+  const supabase = getPrivilegedSupabaseClient('db_sync/sanear_supabase_resfriados.ts');
   console.log('[*] Iniciando saneamento do Supabase para regra: Apenas Resfriados fracionados...');
 
   // 1. Remover registros órfãos ou indevidos de codigos_barras com tipo PESAR

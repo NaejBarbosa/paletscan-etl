@@ -1,19 +1,9 @@
-import { createClient } from '@supabase/supabase-js';
-import dotenv from 'dotenv';
+import { SupabaseClient } from '@supabase/supabase-js';
+import { getPrivilegedSupabaseClient, loadEtlEnv } from '../core/supabase_client';
 
-dotenv.config();
+loadEtlEnv();
 
-const SUPABASE_URL = process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL;
-const SUPABASE_KEY = process.env.SUPABASE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
-
-if (!SUPABASE_URL || !SUPABASE_KEY) {
-  console.error('❌ Variáveis de ambiente SUPABASE_URL e SUPABASE_KEY não configuradas.');
-  process.exit(1);
-}
-
-const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
-
-async function wipeTable(tableName: string) {
+async function wipeTable(supabase: SupabaseClient, tableName: string) {
   let totalDeleted = 0;
   
   // Tenta primeiro deletar via filtro genérico (neq id = 0000...)
@@ -63,21 +53,25 @@ async function wipeTable(tableName: string) {
 }
 
 async function runWipeOnly() {
+  const supabase = getPrivilegedSupabaseClient('db_sync/wipe_db_only.ts');
   console.log('💥 === INICIANDO LIMPEZA DAS BASES DE DADOS (SEM RE-SINCRONIZAÇÃO) ===\n');
 
   console.log('1️⃣ Deletando todos os registros de codigos_barras...');
-  await wipeTable('codigos_barras');
+  await wipeTable(supabase, 'codigos_barras');
 
   console.log('2️⃣ Deletando todos os registros de produtos...');
-  await wipeTable('produtos');
+  await wipeTable(supabase, 'produtos');
 
   console.log('3️⃣ Deletando todas as marcas...');
-  await wipeTable('marcas');
+  await wipeTable(supabase, 'marcas');
 
   console.log('4️⃣ Deletando todos os fabricantes...');
-  await wipeTable('fabricantes');
+  await wipeTable(supabase, 'fabricantes');
 
   console.log('\n✨ Todas as bases de dados do Supabase foram 100% limpas com sucesso!');
 }
 
-runWipeOnly().catch(console.error);
+runWipeOnly().catch((err) => {
+  console.error('❌ Falha na limpeza:', err?.message || err);
+  process.exit(1);
+});

@@ -13,11 +13,10 @@
 
 import * as fs from 'fs';
 import * as path from 'path';
-import dotenv from 'dotenv';
-import { createClient } from '@supabase/supabase-js';
 import { toUUID5 } from './sync.js';
+import { getPrivilegedSupabaseClient, loadEtlEnv, resolveSupabaseCredentials } from '../core/supabase_client';
 
-dotenv.config();
+loadEtlEnv();
 
 const BASE_DIR = path.resolve(process.cwd());
 const PROCESSED_DIR = path.join(BASE_DIR, 'images', 'processed');
@@ -47,12 +46,10 @@ export async function syncImagesToSupabase() {
 
   console.log(`📦 Encontradas ${files.length} imagens em ${PROCESSED_DIR} para upload.`);
 
-  const supabaseUrl = process.env.SUPABASE_URL;
-  const supabaseKey = process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.SUPABASE_KEY;
-
-  if (!supabaseUrl || !supabaseKey || supabaseUrl.includes('sua-instancia')) {
-    console.log('\n⚠️  SUPABASE_URL ou SUPABASE_KEY não configurados no arquivo .env.');
-    console.log('💡 As imagens foram validadas e aguardam credenciais do Supabase para upload.');
+  const resolved = resolveSupabaseCredentials();
+  if (!resolved.ok) {
+    console.log(`\n⚠️  ${resolved.message}`);
+    console.log('💡 As imagens foram validadas e aguardam credenciais privilegiadas do Supabase para upload.');
     
     // Demonstração local da lógica de mapeamento UUID
     for (const filename of files.slice(0, 3)) {
@@ -64,7 +61,7 @@ export async function syncImagesToSupabase() {
     return;
   }
 
-  const supabase = createClient(supabaseUrl, supabaseKey);
+  const supabase = getPrivilegedSupabaseClient('db_sync/sync_images.ts');
 
   let successCount = 0;
   let failCount = 0;

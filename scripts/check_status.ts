@@ -1,16 +1,6 @@
-import { createClient } from "@supabase/supabase-js";
-import dotenv from "dotenv";
-dotenv.config();
+import { getPrivilegedSupabaseClient, loadEtlEnv } from "../core/supabase_client";
 
-const supabaseUrl = process.env.SUPABASE_URL;
-const supabaseKey = process.env.SUPABASE_KEY;
-
-if (!supabaseUrl || !supabaseKey) {
-  console.error("❌ ERRO: SUPABASE_URL ou SUPABASE_KEY não configurados no .env");
-  process.exit(1);
-}
-
-const supabase = createClient(supabaseUrl, supabaseKey);
+loadEtlEnv();
 
 import fs from "fs";
 import path from "path";
@@ -26,8 +16,12 @@ function formatDateTime(d: Date): string {
 }
 
 async function verify() {
+  const supabase = getPrivilegedSupabaseClient("scripts/check_status.ts");
   const now = new Date();
-  const { count: prodCount } = await supabase.from("produtos").select("*", { count: "exact", head: true });
+  const { count: prodCount, error: prodErr } = await supabase.from("produtos").select("*", { count: "exact", head: true });
+  if (prodErr) {
+    throw new Error(`Falha ao consultar produtos no Supabase (${prodErr.code}): ${prodErr.message}`);
+  }
   const { count: codCount } = await supabase.from("codigos_barras").select("*", { count: "exact", head: true });
   const { count: marcaCount } = await supabase.from("marcas").select("*", { count: "exact", head: true });
   const { count: fabCount } = await supabase.from("fabricantes").select("*", { count: "exact", head: true });

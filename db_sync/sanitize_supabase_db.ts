@@ -1,19 +1,9 @@
-import { createClient } from '@supabase/supabase-js';
-import dotenv from 'dotenv';
+import { getPrivilegedSupabaseClient, loadEtlEnv } from '../core/supabase_client';
 
-dotenv.config();
-
-const SUPABASE_URL = process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL;
-const SUPABASE_KEY = process.env.SUPABASE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
-
-if (!SUPABASE_URL || !SUPABASE_KEY) {
-  console.error('❌ Variáveis de ambiente SUPABASE_URL e SUPABASE_KEY não configuradas.');
-  process.exit(1);
-}
-
-const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
+loadEtlEnv();
 
 export async function sanitizeDatabase() {
+  const supabase = getPrivilegedSupabaseClient('db_sync/sanitize_supabase_db.ts');
   console.log('🧹 === INICIANDO HIGIENIZAÇÃO DE PRODUTOS ÓRFÃOS E SEM EAN NO SUPABASE ===\n');
 
   // 1. Buscar todos os produtos
@@ -165,6 +155,9 @@ export async function sanitizeDatabase() {
 }
 
 if (process.argv[1] && process.argv[1].endsWith('sanitize_supabase_db.ts')) {
-  sanitizeDatabase().catch(console.error);
+  sanitizeDatabase().catch((err) => {
+    console.error('❌ Erro na sanitização do Supabase:', err?.message || err);
+    process.exit(1);
+  });
 }
 

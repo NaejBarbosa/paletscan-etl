@@ -107,6 +107,7 @@ alias etl-audit='_paletscan_run audit npm run audit'
 alias etl-wipe='_paletscan_run wipe npm run wipe'
 
 alias etl-full='etl-run'
+alias etl-resume='_paletscan_run resume npm run full:resume'
 
 # ==============================================================================
 # 📊 ALIASES DE MONITORAMENTO DE LOGS & SAÚDE

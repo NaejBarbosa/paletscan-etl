@@ -1,19 +1,8 @@
-import { createClient } from '@supabase/supabase-js';
-import dotenv from 'dotenv';
 import * as fs from 'fs';
 import * as path from 'path';
+import { getPrivilegedSupabaseClient, loadEtlEnv } from '../core/supabase_client';
 
-dotenv.config();
-
-const SUPABASE_URL = process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL;
-const SUPABASE_KEY = process.env.SUPABASE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
-
-if (!SUPABASE_URL || !SUPABASE_KEY) {
-  console.error('❌ Variáveis de ambiente SUPABASE_URL e SUPABASE_KEY não configuradas.');
-  process.exit(1);
-}
-
-const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
+loadEtlEnv();
 
 interface Anomaly {
   category: string;
@@ -23,19 +12,24 @@ interface Anomaly {
 }
 
 async function auditDatabase() {
+  const supabase = getPrivilegedSupabaseClient('scripts/audit_database.ts');
   console.log('🔍 === INICIANDO AUDITORIA EXAUSTIVA DA BASE SUPABASE ===\n');
 
   const anomalies: Anomaly[] = [];
 
   // 1. Buscar Fabricantes
   const { data: fabricantes, error: errFab } = await supabase.from('fabricantes').select('*');
-  if (errFab) console.error('Erro ao buscar fabricantes:', errFab.message);
-  else console.log(`🏢 Fabricantes no Supabase: ${fabricantes?.length || 0}`);
+  if (errFab) {
+    throw new Error(`Erro ao buscar fabricantes: ${errFab.message}`);
+  }
+  console.log(`🏢 Fabricantes no Supabase: ${fabricantes?.length || 0}`);
 
   // 2. Buscar Marcas
   const { data: marcas, error: errMarcas } = await supabase.from('marcas').select('*');
-  if (errMarcas) console.error('Erro ao buscar marcas:', errMarcas.message);
-  else console.log(`🏷️  Marcas no Supabase: ${marcas?.length || 0}`);
+  if (errMarcas) {
+    throw new Error(`Erro ao buscar marcas: ${errMarcas.message}`);
+  }
+  console.log(`🏷️  Marcas no Supabase: ${marcas?.length || 0}`);
 
   // 3. Buscar Produtos (paginado se necessário)
   let allProdutos: any[] = [];
@@ -47,8 +41,7 @@ async function auditDatabase() {
       .select('*')
       .range(from, from + pageSize - 1);
     if (error) {
-      console.error('Erro ao buscar produtos:', error.message);
-      break;
+      throw new Error(`Erro ao buscar produtos: ${error.message}`);
     }
     if (!prods || prods.length === 0) break;
     allProdutos = allProdutos.concat(prods);
@@ -66,8 +59,7 @@ async function auditDatabase() {
       .select('*')
       .range(from, from + pageSize - 1);
     if (error) {
-      console.error('Erro ao buscar códigos de barras:', error.message);
-      break;
+      throw new Error(`Erro ao buscar códigos de barras: ${error.message}`);
     }
     if (!cods || cods.length === 0) break;
     allCodigos = allCodigos.concat(cods);
@@ -219,4 +211,7 @@ async function auditDatabase() {
   }
 }
 
-auditDatabase().catch(console.error);
+auditDatabase().catch((err) => {
+  console.error('❌ Falha na auditoria do Supabase:', err?.message || err);
+  process.exit(1);
+});

@@ -1,18 +1,7 @@
-import { createClient } from "@supabase/supabase-js";
-import dotenv from "dotenv";
 import crypto from "crypto";
+import { getPrivilegedSupabaseClient, loadEtlEnv } from "../core/supabase_client";
 
-dotenv.config({ path: "/root/paletscan-etl/.env" });
-
-const supabaseUrl = process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL;
-const supabaseKey = process.env.SUPABASE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
-
-if (!supabaseUrl || !supabaseKey) {
-  console.error("❌ SUPABASE_URL ou SUPABASE_KEY não configurados.");
-  process.exit(1);
-}
-
-const supabase = createClient(supabaseUrl, supabaseKey);
+loadEtlEnv();
 
 const PALETSCAN_NAMESPACE_BYTES = Buffer.from("6ba7b8109dad11d180b400c04fd430c8", "hex");
 
@@ -28,6 +17,7 @@ function getDeterministicUUID(name: string): string {
 }
 
 async function runSafetyAudit() {
+  const supabase = getPrivilegedSupabaseClient("scripts/test_pwa_crud_and_sync_safety.ts");
   console.log("==================================================================");
   console.log("🔒 TESTE DE INTEGRIDADE E PREVENÇÃO DE PERDA DE DADOS (PWA & DB)");
   console.log("==================================================================");

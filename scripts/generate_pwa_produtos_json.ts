@@ -1,21 +1,10 @@
-import { createClient } from '@supabase/supabase-js';
 import * as fs from 'fs';
 import * as path from 'path';
-import dotenv from 'dotenv';
 import { getLarOfficialSpec } from '../scrapers/lar/catalog_rules';
 import { MANUAL_SEM_IMAGEM_EANS } from '../core/normalizers/image_helper';
+import { getPrivilegedSupabaseClient, loadEtlEnv } from '../core/supabase_client';
 
-dotenv.config();
-
-const SUPABASE_URL = process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL || 'https://xyujqsitpshfqnlogeib.supabase.co';
-const SUPABASE_SERVICE_ROLE_KEY = process.env.SUPABASE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || process.env.SUPABASE_SERVICE_ROLE_KEY || '';
-
-if (!SUPABASE_SERVICE_ROLE_KEY) {
-  console.error('❌ Chave do Supabase não configurada em .env');
-  process.exit(1);
-}
-
-const supabase = createClient(SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY);
+loadEtlEnv();
 
 function calcDvGs1(str: string): number {
   let soma = 0;
@@ -36,6 +25,7 @@ function derivarEanDeDun(dun: string): string | null {
 }
 
 async function generatePwaProdutosJson() {
+  const supabase = getPrivilegedSupabaseClient('scripts/generate_pwa_produtos_json.ts');
   console.log('🔄 Gerando produtos.json 100% padronizado para o repositório PWA...');
 
   let allData: any[] = [];

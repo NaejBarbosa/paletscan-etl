@@ -12,6 +12,11 @@ import {
 } from '../core/normalizers/text_parser';
 import { classifyBrand, FABRICANTE_FRIBOI_ID } from '../core/heuristics/brand_classifier';
 import { classifyProduct } from '../core/heuristics/category_classifier';
+import {
+  isAnonOrPublishableKey,
+  mintEtlAdminJwt,
+  resolveSupabaseCredentials,
+} from '../core/supabase_client';
 
 console.log('════════════════════════════════════════════════════════════════');
 console.log('🧪 TESTE DE REGRESSÃO DO PALETSCAN ETL (NPM 12 / RUNTIME / CORE)');
@@ -130,7 +135,61 @@ testCase('core/manifest/schema_manifest.json e paletscan_aliases.sh íntegros', 
 
   const aliases = fs.readFileSync(path.join(ROOT_DIR, 'paletscan_aliases.sh'), 'utf-8');
   assert(aliases.includes('npm run full'), 'paletscan_aliases.sh deve referenciar npm run full');
+  assert(aliases.includes('etl-resume'), 'paletscan_aliases.sh deve expor atalho etl-resume');
   assert(aliases.includes('NVM_DIR'), 'paletscan_aliases.sh deve configurar NVM_DIR');
+});
+
+console.log('\n🔐 5. Compatibilidade Pós-RLS Hardening (core/supabase_client.ts):');
+
+testCase('Bloqueia chaves públicas sb_publishable_ e JWT anon com diagnóstico explícito', () => {
+  assert.strictEqual(isAnonOrPublishableKey('sb_publishable_abc123'), true);
+  const anonJwtPayload = Buffer.from(JSON.stringify({ role: 'anon', iss: 'supabase' })).toString('base64url');
+  assert.strictEqual(isAnonOrPublishableKey(`eyJhbGciOiJIUzI1NiJ9.${anonJwtPayload}.sig`), true);
+
+  const blocked = resolveSupabaseCredentials({
+    SUPABASE_URL: 'https://xyujqsitpshfqnlogeib.supabase.co',
+    SUPABASE_KEY: 'sb_publishable_abc123',
+    NEXT_PUBLIC_SUPABASE_ANON_KEY: 'sb_publishable_abc123',
+  });
+  assert.strictEqual(blocked.ok, false);
+  if (!blocked.ok) {
+    assert.strictEqual(blocked.reason, 'anon_blocked_by_rls');
+    assert(blocked.message.includes('SUPABASE_SERVICE_ROLE_KEY'));
+  }
+});
+
+testCase('Prioriza SUPABASE_SERVICE_ROLE_KEY mesmo com SUPABASE_KEY/ANON públicas presentes', () => {
+  const resolved = resolveSupabaseCredentials({
+    SUPABASE_URL: 'https://xyujqsitpshfqnlogeib.supabase.co',
+    SUPABASE_KEY: 'sb_publishable_abc123',
+    NEXT_PUBLIC_SUPABASE_ANON_KEY: 'sb_publishable_abc123',
+    SUPABASE_SERVICE_ROLE_KEY: 'sb_secret_privileged_etl_key',
+  });
+  assert.strictEqual(resolved.ok, true);
+  if (resolved.ok) {
+    assert.strictEqual(resolved.mode, 'service_role');
+    assert.strictEqual(resolved.sourceVar, 'SUPABASE_SERVICE_ROLE_KEY');
+    assert.strictEqual(resolved.apiKey, 'sb_secret_privileged_etl_key');
+    assert.strictEqual(resolved.bearerToken, null);
+  }
+});
+
+testCase('Suporta fallback criptográfico via SUPABASE_JWT_SECRET compatível com RLS admin', () => {
+  const resolved = resolveSupabaseCredentials({
+    SUPABASE_URL: 'https://xyujqsitpshfqnlogeib.supabase.co',
+    NEXT_PUBLIC_SUPABASE_ANON_KEY: 'sb_publishable_abc123',
+    SUPABASE_JWT_SECRET: 'super_secret_jwt_signing_key_32_chars_min',
+  });
+  assert.strictEqual(resolved.ok, true);
+  if (resolved.ok) {
+    assert.strictEqual(resolved.mode, 'admin_jwt');
+    assert(resolved.bearerToken && resolved.bearerToken.split('.').length === 3);
+  }
+  const jwt = mintEtlAdminJwt('super_secret_jwt_signing_key_32_chars_min');
+  const claims = JSON.parse(Buffer.from(jwt.split('.')[1], 'base64url').toString('utf-8'));
+  assert.strictEqual(claims.role, 'authenticated');
+  assert.strictEqual(claims.app_metadata?.is_admin, true);
+  assert.strictEqual(claims.app_metadata?.pode_editar_catalogo, true);
 });
 
 console.log('\n════════════════════════════════════════════════════════════════');

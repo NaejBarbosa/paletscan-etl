@@ -22,6 +22,7 @@
     "wipe": "npx tsx db_sync/wipe_db_only.ts",
     "validate:mermaid": "node scripts/validate_mermaid.js",
     "full": "npx tsx scripts/run_full_pipeline.ts",
+    "full:resume": "npx tsx scripts/run_full_pipeline.ts --skip-scrape",
     "build": "tsc",
     "test": "npx tsx scripts/test_etl_regression.ts && npx tsx scripts/test_sast_exec_file_sync.ts",
     "test:integration": "npx tsx scripts/test_sync_and_catalog.ts && npx tsx scripts/test_pwa_crud_and_sync_safety.ts"

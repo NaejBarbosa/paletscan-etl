@@ -14,10 +14,10 @@ import * as fs from 'fs';
 import * as path from 'path';
 import { execSync } from 'child_process';
 import { v5 as uuidv5 } from 'uuid';
-import { createClient, SupabaseClient } from '@supabase/supabase-js';
-import dotenv from 'dotenv';
+import { SupabaseClient } from '@supabase/supabase-js';
 import { sanitizeDatabase } from './sanitize_supabase_db';
 import { formatProductDescription } from '../core/normalizers/text_parser';
+import { getPrivilegedSupabaseClient, loadEtlEnv, resolveSupabaseCredentials } from '../core/supabase_client';
 import {
   downloadAndConvertOfficialWebp,
   MANUAL_SEM_IMAGEM_EANS,
@@ -25,8 +25,8 @@ import {
   LOCAL_PROCESSED_IMG_DIR
 } from '../core/normalizers/image_helper';
 
-// Carrega variáveis de ambiente (.env)
-dotenv.config();
+// Carrega variáveis de ambiente (.env + fallback repo_pwa/.env.local)
+loadEtlEnv();
 
 // Namespace UUIDv5 estático e determinístico do PaletScan ETL
 export const PALETSCAN_NAMESPACE = '6ba7b810-9dad-11d1-80b4-00c04fd430c8';
@@ -392,16 +392,13 @@ export async function syncStagingToSupabase() {
     // -------------------------------------------------------------
     // CAMADA DE CARGA (LOAD): Supabase Upsert Ordenado Resiliente
     // -------------------------------------------------------------
-    const supabaseUrl = process.env.SUPABASE_URL;
-    const supabaseKey = process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.SUPABASE_KEY;
-
-    if (!supabaseUrl || !supabaseKey || supabaseUrl.includes('sua-instancia')) {
-      console.log('\n⚠️  SUPABASE_URL ou SUPABASE_KEY não configurados no arquivo .env.');
-      continue;
+    const resolvedCreds = resolveSupabaseCredentials();
+    if (!resolvedCreds.ok) {
+      throw new Error(resolvedCreds.message);
     }
 
-    console.log(`\n📡 Conectando ao Supabase em: ${supabaseUrl}`);
-    const supabase = createClient(supabaseUrl, supabaseKey);
+    console.log(`\n📡 Conectando ao Supabase em: ${resolvedCreds.url} (modo: ${resolvedCreds.mode} via ${resolvedCreds.sourceVar})`);
+    const supabase = getPrivilegedSupabaseClient('db_sync/sync.ts');
 
     // Busca paginada de TODOS os produtos pré-existentes para detectar novos produtos e alterações/atualizações
     let existingProductIds = new Set<string>();
