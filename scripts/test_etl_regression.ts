@@ -147,7 +147,7 @@ testCase('Bloqueia chaves públicas sb_publishable_ e JWT anon com diagnóstico 
   assert.strictEqual(isAnonOrPublishableKey(`eyJhbGciOiJIUzI1NiJ9.${anonJwtPayload}.sig`), true);
 
   const blocked = resolveSupabaseCredentials({
-    SUPABASE_URL: 'https://xyujqsitpshfqnlogeib.supabase.co',
+    SUPABASE_URL: 'https://example-project.supabase.co',
     SUPABASE_KEY: 'sb_publishable_abc123',
     NEXT_PUBLIC_SUPABASE_ANON_KEY: 'sb_publishable_abc123',
   });
@@ -160,7 +160,7 @@ testCase('Bloqueia chaves públicas sb_publishable_ e JWT anon com diagnóstico 
 
 testCase('Prioriza SUPABASE_SERVICE_ROLE_KEY mesmo com SUPABASE_KEY/ANON públicas presentes', () => {
   const resolved = resolveSupabaseCredentials({
-    SUPABASE_URL: 'https://xyujqsitpshfqnlogeib.supabase.co',
+    SUPABASE_URL: 'https://example-project.supabase.co',
     SUPABASE_KEY: 'sb_publishable_abc123',
     NEXT_PUBLIC_SUPABASE_ANON_KEY: 'sb_publishable_abc123',
     SUPABASE_SERVICE_ROLE_KEY: 'sb_secret_privileged_etl_key',
@@ -176,7 +176,7 @@ testCase('Prioriza SUPABASE_SERVICE_ROLE_KEY mesmo com SUPABASE_KEY/ANON públic
 
 testCase('Suporta fallback criptográfico via SUPABASE_JWT_SECRET compatível com RLS admin', () => {
   const resolved = resolveSupabaseCredentials({
-    SUPABASE_URL: 'https://xyujqsitpshfqnlogeib.supabase.co',
+    SUPABASE_URL: 'https://example-project.supabase.co',
     NEXT_PUBLIC_SUPABASE_ANON_KEY: 'sb_publishable_abc123',
     SUPABASE_JWT_SECRET: 'super_secret_jwt_signing_key_32_chars_min',
   });
