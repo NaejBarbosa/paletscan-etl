@@ -286,7 +286,6 @@ async function generatePwaProdutosJson() {
   const produtosLimpos = Array.from(mapUnicos.values());
 
   const targetPaths = [
-    path.join('/root/repo_pwa', 'produtos.json'),
     path.join('/root/repo_pwa', 'public', 'produtos.json')
   ];
 
